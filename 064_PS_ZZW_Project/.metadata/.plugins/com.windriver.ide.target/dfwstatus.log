@@ -1,0 +1,31 @@
+DFW status and trace log : Wed Aug 13 09:46:55 2025
+
+09:46:55.323 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+09:46:55.338 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+DFW status and trace log : Wed Aug 13 10:03:39 2025
+
+10:03:39.609 ERROR: Socket Error. API: recv, SessionId: 568, ReturnCode:  [SystemErrorCode=10053]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+10:03:39.609 ERROR: Socket Error. API: recv, SessionId: 568, ReturnCode:  [SystemErrorCode=10053]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+10:03:39.609 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+10:03:40.577 ERROR: Socket Error. API: recv, SessionId: 1452, ReturnCode:  [SystemErrorCode=10053]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+10:03:40.577 ERROR: Socket Error. API: recv, SessionId: 1452, ReturnCode:  [SystemErrorCode=10053]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+10:03:40.577 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+15:27:01.519 ERROR: Socket Error. API: recv, SessionId: 1048, ReturnCode:  [SystemErrorCode=10054]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+15:27:01.519 ERROR: Socket Error. API: recv, SessionId: 1048, ReturnCode:  [SystemErrorCode=10054]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+15:27:01.519 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+15:27:01.519 Operation succeeded: ShutdownServer
+  Reason: ERRNone  Severity: ERRSuccessful15:27:01.519 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+15:27:34.495 ERROR: WTX error: WTX_ERR_API_REGISTRY_UNREACHABLE
+  SevError(2) : dfwwtx.cpp : 120

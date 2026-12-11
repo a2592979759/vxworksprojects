@@ -1,0 +1,12 @@
+2026-04-17 10:09:28 , Data Monitor, com.windriver.scopetools.common.core.link.wtx.ScopeCommonWtxLink loadFpLib
+FINEST: Loaded module libfp.so 
+2026-04-17 10:09:28 , Data Monitor, com.windriver.scopetools.common.core.link.wtx.ScopeCommonWtxLink loadScopeutils
+FINEST: Loaded module scopeutils.so 
+2026-04-17 10:16:06 , Memory Analyzer, com.windriver.scopetools.common.core.link.ScopeCommonTargetLink buildConnection
+INFO: Attached link to VxWorks6x_192.168.0.50@WIN-20240806WYT:5698
+2026-04-17 10:19:16 , Memory Analyzer, com.windriver.scopetools.common.core.link.ScopeCommonTargetLink$WriterWorker run
+INFO: Unable to ping VxWorks6x_192.168.0.50@WIN-20240806WYT; close connection
+2026-04-17 10:19:21 , Memory Analyzer, com.windriver.scopetools.common.core.link.wtx.ScopeCommonWtxLink$HeartBeat run
+WARNING: Lost connection to target
+2026-04-17 10:19:22 , Memory Analyzer, com.windriver.scopetools.common.core.link.ScopeCommonTargetLink disconnected
+INFO: Detached from VxWorks6x_192.168.0.50@WIN-20240806WYT:5698

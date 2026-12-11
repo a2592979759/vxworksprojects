@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workbench progressCount="46" version="2.0">
+<workbenchAdvisor/>
+<window height="1096" width="945" x="209" y="53">
+<fastViewData fastViewLocation="1024"/>
+<perspectiveBar>
+<itemSize x="160"/>
+</perspectiveBar>
+<coolbarLayout>
+<coolItem id="group.file" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.workbench.file" itemType="typeToolBarContribution" x="374" y="28"/>
+<coolItem id="additions" itemType="typeGroupMarker"/>
+<coolItem id="com.windriver.ide.cfg.components.clients.opcae.actionSet" itemType="typeToolBarContribution" x="38" y="28"/>
+<coolItem id="com.windriver.ide.cfg.components.clients.opcda.actionSet" itemType="typeToolBarContribution" x="43" y="28"/>
+<coolItem id="com.windriver.ide.ocd.ui.welcomescreen.action" itemType="typeToolBarContribution" x="38" y="28"/>
+<coolItem id="com.windriver.ide.wrlinux.ui.quiltActionSet" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="org.eclipse.debug.ui.launchActionSet" itemType="typeToolBarContribution" x="95" y="28"/>
+<coolItem id="org.eclipse.search.searchActionSet" itemType="typeToolBarContribution" x="55" y="28"/>
+<coolItem id="org.eclipse.ui.edit.text.actionSet.presentation" itemType="typeToolBarContribution" x="84" y="28"/>
+<coolItem id="org.eclipse.wst.xml.ui.perspective.NewFileToolBar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="org.eclipse.wst.xml.ui.design.DesignToolBar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="org.eclipse.debug.ui.launch.toolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="org.eclipse.debug.ui.main.toolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="com.windriver.analysis.ui.actionSets.STActionSet" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="com.windriver.ide.wrlinux.iapp.toolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="com.windriver.ide.wrlinux.ui.git.toolbarMenu" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="com.windriver.ide.vxworks55.toolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="com.windriver.ide.target.ui.global.targettoolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="com.windriver.debug.ui.epl.main.toolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="group.nav" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.workbench.navigate" itemType="typeToolBarContribution" x="229" y="22"/>
+<coolItem id="group.editor" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.DefaultTextEditor" itemType="typePlaceholder" x="-1" y="-1"/>
+<coolItem id="org.eclipse.cdt.ui.editor.CEditor" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="group.help" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.workbench.help" itemType="typeToolBarContribution" x="-1" y="-1"/>
+</coolbarLayout>
+<page aggregateWorkingSetId="Aggregate for window 1768876892233" focus="true" label="Workspace - Basic Device Development">
+<editors>
+<editorArea activeWorkbook="DefaultEditorWorkbook">
+<info part="DefaultEditorWorkbook">
+<folder appearance="1" expanded="2">
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+<part id="1"/>
+<part id="2"/>
+<part id="3"/>
+<part id="4"/>
+<part id="5"/>
+<part id="6"/>
+<part id="7"/>
+<part id="8"/>
+<part id="9"/>
+<part id="10"/>
+<part id="11"/>
+<part id="12"/>
+<part id="13"/>
+<part id="14"/>
+<part id="15"/>
+<part id="16"/>
+<part id="17"/>
+<part id="18"/>
+<part id="19"/>
+<part id="20"/>
+<part id="21"/>
+<part id="22"/>
+<part id="23"/>
+<part id="24"/>
+<part id="25"/>
+<part id="26"/>
+<part id="27"/>
+<part id="28"/>
+</presentation>
+</folder>
+</info>
+</editorArea>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="main.c" partName="main.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/src/main.c" title="main.c" tooltip="LS0905PSPro/src/main.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/src/main.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="2949" selectionTopPixel="969"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="ap_getcmd.c" partName="ap_getcmd.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/ap/ap_getcmd.c" title="ap_getcmd.c" tooltip="LS0905PSPro/ap/ap_getcmd.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/ap/ap_getcmd.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="10" selectionOffset="4735" selectionTopPixel="3162"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hm_time_control.c" partName="hm_time_control.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260615/LS0905PSPro/mac/hm_time_control.c" title="hm_time_control.c" tooltip="LS0905PSPro/mac/hm_time_control.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/hm_time_control.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="11" selectionOffset="44075" selectionTopPixel="27098"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hm_downlink.c" partName="hm_downlink.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260615/LS0905PSPro/mac/hm_downlink.c" title="hm_downlink.c" tooltip="LS0905PSPro/mac/hm_downlink.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/hm_downlink.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="54910" selectionTopPixel="27982"/>
+</editor>
+<editor activePart="true" focus="true" id="org.eclipse.cdt.ui.editor.CEditor" name="hm_uplink.c" partName="hm_uplink.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260615/LS0905PSPro/mac/hm_uplink.c" title="hm_uplink.c" tooltip="LS0905PSPro/mac/hm_uplink.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/hm_uplink.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="36819" selectionTopPixel="22066"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="main.h" partName="main.h" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260615/LS0905PSPro/src/main.h" title="main.h" tooltip="LS0905PSPro/src/main.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/src/main.h"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="9049" selectionTopPixel="1105"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hm_rtt.c" partName="hm_rtt.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/mac/hm_rtt.c" title="hm_rtt.c" tooltip="LS0905PSPro/mac/hm_rtt.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/hm_rtt.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="10640" selectionTopPixel="6239"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hm_rtt.h" partName="hm_rtt.h" path="F:/0905/LS0905PSvx1_2026_4_3_bak/LS0905PSvx1/LS0905PSPro/mac/hm_rtt.h" title="hm_rtt.h" tooltip="LS0905PSPro/mac/hm_rtt.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/hm_rtt.h"/>
+<editorState selectionHorizontalPixel="0" selectionLength="19" selectionOffset="2357" selectionTopPixel="1003"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="commen.h" partName="commen.h" path="F:/0905/LS0905PSvx1_2026_4_3_bak/LS0905PSvx1/LS0905PSPro/base/commen.h" title="commen.h" tooltip="LS0905PSPro/base/commen.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/base/commen.h"/>
+<editorState selectionHorizontalPixel="0" selectionLength="21" selectionOffset="6167" selectionTopPixel="5100"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="mac_frequency_hopper.c" partName="mac_frequency_hopper.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260615/LS0905PSPro/mac/mac_frequency_hopper.c" title="mac_frequency_hopper.c" tooltip="LS0905PSPro/mac/mac_frequency_hopper.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/mac_frequency_hopper.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="24" selectionOffset="54429" selectionTopPixel="31586"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hm_ICR_route.c" partName="hm_ICR_route.c" path="F:/0905/LS0905PSvx1_bak_2026-3-17/LS0905PSvx1/LS0905PSPro/route/hm_ICR_route.c" title="hm_ICR_route.c" tooltip="LS0905PSPro/route/hm_ICR_route.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/route/hm_ICR_route.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="1" selectionOffset="2330" selectionTopPixel="816"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="mac_main_task.c" partName="mac_main_task.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/mac/mac_main_task.c" title="mac_main_task.c" tooltip="LS0905PSPro/mac/mac_main_task.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/mac_main_task.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="9" selectionOffset="1791" selectionTopPixel="1224"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="mac.h" partName="mac.h" path="F:/0905/LS0905PSvx1_2026_4_3_bak/LS0905PSvx1/LS0905PSPro/src/mac.h" title="mac.h" tooltip="LS0905PSPro/src/mac.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/src/mac.h"/>
+<editorState selectionHorizontalPixel="0" selectionLength="1128" selectionOffset="81" selectionTopPixel="374"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="wnc_rrm_com.c" partName="wnc_rrm_com.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/wnl/wnc_rrm_com.c" title="wnc_rrm_com.c" tooltip="LS0905PSPro/wnl/wnc_rrm_com.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/wnl/wnc_rrm_com.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="2230" selectionTopPixel="901"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="pldriver.c" partName="pldriver.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/src/pldriver.c" title="pldriver.c" tooltip="LS0905PSPro/src/pldriver.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/src/pldriver.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="917" selectionTopPixel="0"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="xvc_server.c" partName="xvc_server.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/ap/xvc_server.c" title="xvc_server.c" tooltip="LS0905PSPro/ap/xvc_server.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/ap/xvc_server.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="11" selectionOffset="12233" selectionTopPixel="8721"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="set_node_id_and_ip.c" partName="set_node_id_and_ip.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/ap/set_node_id_and_ip.c" title="set_node_id_and_ip.c" tooltip="LS0905PSPro/ap/set_node_id_and_ip.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/ap/set_node_id_and_ip.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="8" selectionOffset="2981" selectionTopPixel="1700"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="udp_port_func.c" partName="udp_port_func.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/ap/udp_port_func.c" title="udp_port_func.c" tooltip="LS0905PSPro/ap/udp_port_func.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/ap/udp_port_func.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="10670" selectionTopPixel="4641"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hm_IAR_route.c" partName="hm_IAR_route.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/route/hm_IAR_route.c" title="hm_IAR_route.c" tooltip="LS0905PSPro/route/hm_IAR_route.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/route/hm_IAR_route.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="5" selectionOffset="10846" selectionTopPixel="2822"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="mac_task_init.c" partName="mac_task_init.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/mac/mac_task_init.c" title="mac_task_init.c" tooltip="LS0905PSPro/mac/mac_task_init.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/mac/mac_task_init.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="12" selectionOffset="455" selectionTopPixel="0"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="fmql_gpio.c" partName="fmql_gpio.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/gpio/fmql_gpio.c" title="fmql_gpio.c" tooltip="LS0905PSPro/gpio/fmql_gpio.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/gpio/fmql_gpio.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="393" selectionTopPixel="527"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="fmsh_ps_parameters.h" partName="fmsh_ps_parameters.h" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/gpio/fmsh_ps_parameters.h" title="fmsh_ps_parameters.h" tooltip="LS0905PSPro/gpio/fmsh_ps_parameters.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/gpio/fmsh_ps_parameters.h"/>
+<editorState selectionHorizontalPixel="0" selectionLength="18" selectionOffset="1417" selectionTopPixel="531"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="sockLib.h" partName="sockLib.h" title="sockLib.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\wrn\coreip\sockLib.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\wrn\coreip\sockLib.h" project="LS0905PSPro"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="3405" selectionTopPixel="531"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="taskLib.h" partName="taskLib.h" title="taskLib.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\taskLib.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\taskLib.h" project="LS0905PSPro"/>
+<editorState selectionHorizontalPixel="0" selectionLength="11" selectionOffset="41202" selectionTopPixel="15582"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="wvBufferP.h" partName="wvBufferP.h" title="wvBufferP.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\private\wvBufferP.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\private\wvBufferP.h" project="LS0905PSPro"/>
+<editorState selectionHorizontalPixel="0" selectionLength="11" selectionOffset="1976" selectionTopPixel="548"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="mac.c" partName="mac.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/src/mac.c" title="mac.c" tooltip="LS0905PSPro/src/mac.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/src/mac.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="348" selectionTopPixel="493"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="mac_com.c" partName="mac_com.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/wnl/mac_com.c" title="mac_com.c" tooltip="LS0905PSPro/wnl/mac_com.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/wnl/mac_com.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="17" selectionOffset="2262" selectionTopPixel="1037"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="wnc_rrm_res_proc.c" partName="wnc_rrm_res_proc.c" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/wnl/wnc_rrm_res_proc.c" title="wnc_rrm_res_proc.c" tooltip="LS0905PSPro/wnl/wnc_rrm_res_proc.c" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/wnl/wnc_rrm_res_proc.c"/>
+<editorState selectionHorizontalPixel="0" selectionLength="0" selectionOffset="29369" selectionTopPixel="14501"/>
+</editor>
+<editor id="org.eclipse.cdt.ui.editor.CEditor" name="hl_com.h" partName="hl_com.h" path="E:/vxworksProject/0905_vxworks_total_project/vx_20260511/LS0905PSPro/wnl/hl_com.h" title="hl_com.h" tooltip="LS0905PSPro/wnl/hl_com.h" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.part.FileEditorInputFactory" path="/LS0905PSPro/wnl/hl_com.h"/>
+<editorState selectionHorizontalPixel="0" selectionLength="14" selectionOffset="13294" selectionTopPixel="6409"/>
+</editor>
+</editors>
+<views>
+<view id="org.eclipse.ui.navigator.ProjectExplorer" partName="Project Explorer">
+<viewState CommonNavigator.LINKING_ENABLED="0" org.eclipse.cdt.ui.cview.groupincludes="true" org.eclipse.cdt.ui.cview.groupmacros="false" org.eclipse.cdt.ui.editor.CUChildren="false" org.eclipse.ui.navigator.resources.workingSets.showTopLevelWorkingSets="0"/>
+</view>
+<view id="com.windriver.ide.target.ui.TargetConsoleView" partName="Target Consoles">
+<viewState/>
+</view>
+<view id="org.eclipse.search.ui.views.SearchView" partName="Search">
+<viewState isPinned="false">
+<view IMemento.internal.id="org.eclipse.search.text.RetrieverPage" org.eclipse.search.lastActivation="1" org.eclipse.search.restore="true"/>
+<view IMemento.internal.id="" org.eclipse.search.lastActivation="0"/>
+</viewState>
+</view>
+<view id="org.eclipse.rse.ui.view.systemView" partName="Remote Systems">
+<viewState/>
+</view>
+<view id="org.eclipse.cdt.ui.callHierarchy" partName="Call Hierarchy">
+<viewState showFilesInLabels="false" variableFilter="false"/>
+</view>
+<view id="org.eclipse.tm.terminal.view.TerminalView" partName="Terminal 1">
+<viewState Title="Terminal 1" _keys_="Title,connectionManageractive,connectionManagerconnection0HasCommandInputField,connectionManagerconnection0PartName,connectionManagersize" connectionManageractive="connection0" connectionManagerconnection0HasCommandInputField="false" connectionManagerconnection0PartName="Terminal 1" connectionManagersize="1"/>
+</view>
+<view id="com.windriver.ide.ui.build.WRBuildConsoleView" partName="Build Console">
+<viewState>
+<buildArgsViewState traceBuildRun="true">
+<buildArgs selection=""/>
+</buildArgsViewState>
+<buildJobsState numberJobs="2" useJobs="false"/>
+</viewState>
+</view>
+<view id="org.eclipse.ui.views.TaskList" partName="Tasks">
+<viewState PRIMARY_SORT_FIELD="org.eclipse.ui.ide.completionField" categoryGroup="none" markerContentGenerator="org.eclipse.ui.ide.tasksGenerator" partName="Tasks">
+<columnWidths org.eclipse.ui.ide.completionField="40" org.eclipse.ui.ide.descriptionField="693" org.eclipse.ui.ide.locationField="90" org.eclipse.ui.ide.markerType="90" org.eclipse.ui.ide.pathField="120" org.eclipse.ui.ide.priorityField="30" org.eclipse.ui.ide.resourceField="90"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.completionField"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.priorityField"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.descriptionField"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.resourceField"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.pathField"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.locationField"/>
+<visible IMemento.internal.id="org.eclipse.ui.ide.markerType"/>
+</viewState>
+</view>
+<view id="org.eclipse.ui.views.ContentOutline" partName="Outline">
+<viewState/>
+</view>
+</views>
+<perspectives activePart="org.eclipse.cdt.ui.editor.CEditor" activePerspective="com.windriver.ide.perspective.SDE">
+<perspective editorAreaTrimState="2" editorAreaVisible="1" fixed="0" version="0.016">
+<descriptor class="com.windriver.ide.ui.SDEPerspectiveFactory" id="com.windriver.ide.perspective.SDE" label="Basic Device Development"/>
+<alwaysOnActionSet id="org.eclipse.ui.cheatsheets.actionSet"/>
+<alwaysOnActionSet id="org.eclipse.search.searchActionSet"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.annotationNavigation"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.navigation"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.convertLineDelimitersTo"/>
+<alwaysOnActionSet id="org.eclipse.ui.externaltools.ExternalToolsSet"/>
+<alwaysOnActionSet id="org.eclipse.ui.actionSet.keyBindings"/>
+<alwaysOnActionSet id="org.eclipse.ui.actionSet.openFiles"/>
+<alwaysOnActionSet id="org.eclipse.rse.core.search.searchActionSet"/>
+<alwaysOnActionSet id="com.windriver.ide.search.ui.actionSet"/>
+<alwaysOnActionSet id="com.windriver.ide.cfg.components.clients.opcda.actionSet"/>
+<alwaysOnActionSet id="com.windriver.ide.cfg.components.clients.opcae.actionSet"/>
+<alwaysOnActionSet id="com.windriver.ide.ui.help.feedback"/>
+<alwaysOnActionSet id="com.windriver.ide.ui.SetEmacsKeys"/>
+<alwaysOnActionSet id="com.windriver.ide.common.ui.script"/>
+<alwaysOnActionSet id="com.windriver.ide.launch.run"/>
+<alwaysOnActionSet id="com.windriver.ide.debug.ui.osobjects.actionSets"/>
+<alwaysOnActionSet id="com.windriver.ide.launch.download"/>
+<alwaysOnActionSet id="com.windriver.windview.plugins.lttng2x.openLTTng2Trace.actionSet"/>
+<alwaysOnActionSet id="com.windriver.ide.wrlinux.ui.quiltActionSet"/>
+<alwaysOnActionSet id="com.intel.debugger.ui.cdtextension.actionSet"/>
+<alwaysOnActionSet id="com.windriver.scopetools.memscope.Memory"/>
+<alwaysOnActionSet id="com.windriver.ide.ocd.ui.welcomescreen.action"/>
+<alwaysOnActionSet id="org.eclipse.ui.NavigateActionSet"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.presentation"/>
+<alwaysOnActionSet id="org.eclipse.cdt.ui.OpenActionSet"/>
+<alwaysOnActionSet id="org.eclipse.cdt.ui.SearchActionSet"/>
+<alwaysOnActionSet id="org.eclipse.cdt.ui.NavigationActionSet"/>
+<alwaysOnActionSet id="org.eclipse.debug.ui.launchActionSet"/>
+<alwaysOnActionSet id="com.windriver.ide.ui.internal.wwwLinksActionSet"/>
+<show_view_action id="org.eclipse.ui.navigator.ProjectExplorer"/>
+<show_view_action id="com.windriver.ide.ui.project.WRFileView"/>
+<show_view_action id="org.eclipse.ui.views.ProgressView"/>
+<show_view_action id="org.eclipse.pde.runtime.LogView"/>
+<show_view_action id="com.windriver.ide.ui.build.WRBuildConsoleView"/>
+<show_view_action id="org.eclipse.ui.views.ContentOutline"/>
+<show_view_action id="org.eclipse.ui.views.TaskList"/>
+<show_view_action id="org.eclipse.ui.views.ProblemView"/>
+<show_view_action id="org.eclipse.ui.views.PropertySheet"/>
+<show_view_action id="org.eclipse.tm.terminal.view.TerminalView"/>
+<show_view_action id="org.eclipse.rse.ui.view.systemView"/>
+<new_wizard_action id="com.windriver.ide.ui.build.wizards.WRBuildTargetWizard"/>
+<new_wizard_action id="org.eclipse.ui.wizards.new.folder"/>
+<new_wizard_action id="org.eclipse.ui.wizards.new.file"/>
+<new_wizard_action id="com.windriver.ide.ui.project.wizards.WRNewFileWizard"/>
+<perspective_action id="com.windriver.ide.perspective.SDE"/>
+<perspective_action id="com.windriver.ide.perspective.ADE"/>
+<perspective_action id="DFE"/>
+<perspective_action id="com.windriver.ide.perspective.OCD"/>
+<hide_menu_item_id id="org.eclipse.ui.edit.addBookmark"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.open.editor"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.merge"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.ToggleBreakpoint"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.AllInstances"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.branch"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.inline"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.StepReturn"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.pull.up"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.Execute"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.setPcToFrameFunctionAction"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.ProfileLast"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.move.element"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.self.encapsulate.field"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.addToWorkingSet"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.write.access.in.project"/>
+<hide_menu_item_id id="org.eclipse.ltk.ui.refactor.apply.refactoring.script"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.AllReferences"/>
+<hide_menu_item_id id="org.eclipse.ui.file.revert"/>
+<hide_menu_item_id id="org.eclipse.ui.cheatsheets.actions.CheatSheetHelpMenuAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.open.super.implementation"/>
+<hide_menu_item_id id="org.eclipse.ui.window.closeAllPerspectives"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.structure.select.previous"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.generate.hashcode.equals"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.structure.select.last"/>
+<hide_menu_item_id id="org.eclipse.cdt.ui.navigate.open.type.in.hierarchy"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.addExpressionTracepointAction"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.addExpressionBreakpointAction"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.RunToLine"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.surround.with.quickMenu"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.introduce.factory"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.AddClassPrepareBreakpoint"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.SkipAllBreakpoints"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.search.find.occurrences"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.read.access.in.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.Watch"/>
+<hide_menu_item_id id="org.eclipse.ui.help.quickStartAction"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.goInto"/>
+<hide_menu_item_id id="org.eclipse.equinox.p2.ui.sdk.update"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.references.in.working.set"/>
+<hide_menu_item_id id="org.eclipse.team.ui.ConfigureProject"/>
+<hide_menu_item_id id="org.eclipse.pde.ui.openPluginArtifact"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.tag"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.format.document"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.setKeywordSubstitution"/>
+<hide_menu_item_id id="org.eclipse.cdt.make.ui.targetBuildCommand"/>
+<hide_menu_item_id id="org.eclipse.equinox.p2.ui.sdk.install"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.rename.element"/>
+<hide_menu_item_id id="com.windriver.ide.staticanalysis.ui.openTypeInHierarchy"/>
+<hide_menu_item_id id="org.eclipse.ltk.ui.refactor.create.refactoring.script"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.extract.superclass"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.generate.javadoc"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.introduce.parameter"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.open.type.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.ToggleMethodBreakpoint"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.updateSwitch"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.infer.type.arguments"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.format.active.elements"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.StepIntoSelection"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.push.down"/>
+<hide_menu_item_id id="org.eclipse.ui.window.newEditor"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.actions.BreakpointTypesContribution"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.dropToFrameAction"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.selectWorkingSets"/>
+<hide_menu_item_id id="org.eclipse.ui.edit.text.shiftRight"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.extract.method"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.StepOver"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.occurrences.in.file.quickMenu"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.find.broken.nls.keys"/>
+<hide_menu_item_id id="org.eclipse.ui.file.saveAll"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.extract.class"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.introduce.indirection"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.navigate.gotopackage"/>
+<hide_menu_item_id id="org.eclipse.jdt.junit.gotoTest"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.write.access.in.workspace"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.quick.format"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.setBreakpointAtFrameFunctionAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.navigate.gototype"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.write.access.in.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.implementors.in.workspace"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.structure.select.enclosing"/>
+<hide_menu_item_id id="org.eclipse.cdt.dsf.debug.ui.refreshAll"/>
+<hide_menu_item_id id="org.eclipse.cdt.dsf.test.fileBrowser"/>
+<hide_menu_item_id id="org.eclipse.cdt.debug.ui.internal.actions.RestartActionDelegate"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.add.block.comment"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.navigate.open.type"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.Resume"/>
+<hide_menu_item_id id="com.windriver.ide.wrlinux.ui.quiltAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.add.unimplemented.constructors"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.addDataBreakpointAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.open.external.javadoc"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.ForceReturn"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.goto.matching.bracket"/>
+<hide_menu_item_id id="org.eclipse.cdt.ui.edit.text.rename.element"/>
+<hide_menu_item_id id="org.eclipse.debug.internal.ui.actions.ProfileWithConfigurationAction"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.update"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.declarations.in.working.set"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.runToFrameAddressAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.indent"/>
+<hide_menu_item_id id="org.eclipse.ui.file.closeAll"/>
+<hide_menu_item_id id="org.eclipse.cdt.debug.internal.ui.actions.SignalZeroWorkbenchActionDelegate"/>
+<hide_menu_item_id id="org.eclipse.ui.edit.rename"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.add.block.comment"/>
+<hide_menu_item_id id="com.windriver.ide.ui.internal.actions.WROpenOnlineSupport"/>
+<hide_menu_item_id id="org.eclipse.ui.ToggleCoolbarAction"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.showHistory"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.clean.up"/>
+<hide_menu_item_id id="org.eclipse.debug.internal.ui.actions.ProfileHistoryMenuAction"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.addLineBreakpointAction"/>
+<hide_menu_item_id id="com.windriver.ide.vxworks55.action.launch_tornado"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.goToResource"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.gotoBreadcrumb"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.promote.local.variable"/>
+<hide_menu_item_id id="org.eclipse.ui.internal.ide.actions.BuildSetMenu"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.StepInto"/>
+<hide_menu_item_id id="org.eclipse.ui.edit.move"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.use.supertype"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.extract.local.variable"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.references.in.workspace"/>
+<hide_menu_item_id id="org.eclipse.ui.help.tipsAndTricksAction"/>
+<hide_menu_item_id id="org.eclipse.cdt.ui.edit.opendecl"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.up"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.extract.interface"/>
+<hide_menu_item_id id="org.eclipse.team.ui.synchronizeLast"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.showDisassemblyAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.refactor.migrate.jar"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.read.access.in.workspace"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.declarations.in.project"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.implementors.in.project"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.Terminate"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.toggle.comment"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.create.getter.setter"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.OpenProfileConfigurations"/>
+<hide_menu_item_id id="com.windriver.ide.staticanalysis.ui.openElementInCallHierarchy"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.externalize.strings"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.generate.constructor.using.fields"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.add"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.add.javadoc.comment"/>
+<hide_menu_item_id id="org.eclipse.wst.xml.ui.previousSibling"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.addLineTracepointAction"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.menu.showBreakpointsStatusAction"/>
+<hide_menu_item_id id="org.eclipse.cdt.ui.edit.open.call.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.copy.qualified.name"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.read.access.in.working.set"/>
+<hide_menu_item_id id="org.eclipse.ui.update.findAndInstallUpdates"/>
+<hide_menu_item_id id="com.windriver.ide.ui.internal.actions.WROpenDeveloperCenter"/>
+<hide_menu_item_id id="org.eclipse.cdt.debug.ui.actions.MoveToLine"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.sort.members"/>
+<hide_menu_item_id id="org.eclipse.ltk.ui.refactor.show.refactoring.history"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.refreshThreadsAction"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.Suspend"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.Display"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.remove.block.comment"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.ToggleWatchpoint"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.GenerateDiff"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.toggle.comment"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.declarations.in.hierarchy"/>
+<hide_menu_item_id id="com.windriver.scopetools.memscope.WRMemoryToolbarAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.override.methods"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.navigate.open.type.in.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.change.type"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.showAnnotation"/>
+<hide_menu_item_id id="com.windriver.ide.target.ui.actions.contrib.TargetModeSubmenuContributionItem"/>
+<hide_menu_item_id id="org.eclipse.ui.project.buildAutomatically"/>
+<hide_menu_item_id id="com.windriver.ide.debug.ui.refreshStackAction"/>
+<hide_menu_item_id id="org.eclipse.ui.externaltools.ExternalToolMenuDelegateMenu"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.introduce.parameter.object"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.write.access.in.working.set"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.ToggleLineBreakpoint"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.create.delegate.methods"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.removeFromWorkingSet"/>
+<hide_menu_item_id id="org.eclipse.team.ui.applyPatch"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.modify.method.parameters"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.read.access.in.project"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.move.inner.to.top.level"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.commit"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.ToggleStepFilters"/>
+<hide_menu_item_id id="org.eclipse.ui.help.installationDialog"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.back"/>
+<hide_menu_item_id id="org.eclipse.cdt.make.ui.targetCreateCommand"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.add.import"/>
+<hide_menu_item_id id="org.eclipse.cdt.ui.navigate.open.element.in.call.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.ui.edit.text.toggleInsertMode"/>
+<hide_menu_item_id id="org.eclipse.ui.help.dynamicHelp"/>
+<hide_menu_item_id id="viewsShowIn"/>
+<hide_menu_item_id id="com.windriver.ide.launch.WRDownloddToolbarAction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.convert.anonymous.to.nested"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.Inspect"/>
+<hide_menu_item_id id="org.eclipse.team.cvs.ui.ignore"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.references.in.project"/>
+<hide_menu_item_id id="com.windriver.ide.ui.internal.actions.register2eclipseaction"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.extract.constant"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.remove.block.comment"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.cleanup.document"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.implementors.in.working.set"/>
+<hide_menu_item_id id="org.eclipse.wst.xml.ui.nextSibling"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.declarations.in.workspace"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.open.call.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.cdt.debug.ui.actions.ResumeAtLine"/>
+<hide_menu_item_id id="org.eclipse.ui.edit.text.shiftLeft"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.organize.imports"/>
+<hide_menu_item_id id="org.eclipse.search.ui.openSearchDialog"/>
+<hide_menu_item_id id="org.eclipse.ui.update.manageConfiguration"/>
+<hide_menu_item_id id="org.eclipse.debug.ui.commands.RemoveAllBreakpoints"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.format"/>
+<hide_menu_item_id id="org.eclipse.wst.sse.ui.structure.select.next"/>
+<hide_menu_item_id id="org.eclipse.jdt.debug.ui.commands.AddExceptionBreakpoint"/>
+<hide_menu_item_id id="org.eclipse.jdt.ui.edit.text.java.search.references.in.hierarchy"/>
+<hide_menu_item_id id="org.eclipse.ui.navigate.forward"/>
+<hide_menu_item_id id="org.eclipse.cdt.ui.edit.open.type.hierarchy"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.RunToLine"/>
+<hide_toolbar_item_id id="com.windriver.ide.launch.WRDownloddToolbarAction"/>
+<hide_toolbar_item_id id="org.eclipse.ui.externaltools.ExternalToolMenuDelegateToolbar"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.Terminate"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.StepReturn"/>
+<hide_toolbar_item_id id="com.windriver.ide.ui.SetEmacsKeysAction"/>
+<hide_toolbar_item_id id="org.eclipse.team.ui.synchronizeAll"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.SkipAllBreakpoints"/>
+<hide_toolbar_item_id id="com.windriver.ide.search.performOpenTextSearch"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.dsf.debug.ui.refreshAll"/>
+<hide_toolbar_item_id id="com.windriver.ide.staticanalysis.ui.openElementInCallHierarchy"/>
+<hide_toolbar_item_id id="org.eclipse.ui.navigate.selectWorkingSets"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.StepOver"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.Resume"/>
+<hide_toolbar_item_id id="org.eclipse.jdt.ui.navigate.open.type"/>
+<hide_toolbar_item_id id="org.eclipse.jdt.ui.edit.text.java.toggleBreadcrumb"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.ui.actions.NewFolderDropDown"/>
+<hide_toolbar_item_id id="com.windriver.ide.vxworks55.action.launch_tornado"/>
+<hide_toolbar_item_id id="com.windriver.ide.wrlinux.ui.quiltAction"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.ui.actions.NewTypeDropDown"/>
+<hide_toolbar_item_id id="org.eclipse.ui.navigate.addToWorkingSet"/>
+<hide_toolbar_item_id id="org.eclipse.ant.ui.toggleAutoReconcile"/>
+<hide_toolbar_item_id id="org.eclipse.jdt.ui.actions.OpenPackageWizard"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.DropToFrame"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.ui.navigate.opentype"/>
+<hide_toolbar_item_id id="org.eclipse.jdt.ui.actions.OpenProjectWizard"/>
+<hide_toolbar_item_id id="org.eclipse.ui.navigate.removeFromWorkingSet"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.StepInto"/>
+<hide_toolbar_item_id id="com.windriver.ide.staticanalysis.ui.openTypeInHierarchy"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.make.ui.UpdateMakeAction"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.debug.ui.actions.ToggleInstructionStepMode"/>
+<hide_toolbar_item_id id="org.eclipse.ant.ui.toggleMarkOccurrences"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.Disconnect"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.ToggleStepFilters"/>
+<hide_toolbar_item_id id="org.eclipse.jdt.ui.edit.text.java.toggleMarkOccurrences"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.ui.actions.NewProjectDropDown"/>
+<hide_toolbar_item_id id="org.eclipse.debug.ui.commands.Suspend"/>
+<hide_toolbar_item_id id="org.eclipse.cdt.ui.actions.NewFileDropDown"/>
+<hide_toolbar_item_id id="org.eclipse.ui.edit.text.toggleShowSelectedElementOnly"/>
+<hide_toolbar_item_id id="org.eclipse.jdt.ui.actions.NewTypeDropDown"/>
+<hide_toolbar_item_id id="org.eclipse.team.cvs.ui.checkout"/>
+<hide_toolbar_item_id id="org.eclipse.debug.internal.ui.actions.ProfileDropDownAction"/>
+<hide_toolbar_item_id id="com.windriver.scopetools.memscope.WRMemoryToolbarAction"/>
+<view id="org.eclipse.ui.navigator.ProjectExplorer"/>
+<view id="org.eclipse.rse.ui.view.systemView"/>
+<view id="org.eclipse.ui.views.TaskList"/>
+<view id="org.eclipse.tm.terminal.view.TerminalView"/>
+<view id="com.windriver.ide.ui.build.WRBuildConsoleView"/>
+<view id="org.eclipse.search.ui.views.SearchView"/>
+<view id="org.eclipse.cdt.ui.callHierarchy"/>
+<view id="com.windriver.ide.target.ui.TargetConsoleView"/>
+<fastViewBars>
+<fastViewBar fastViewLocation="131072" id="right" orientation="512" selectedTabId="org.eclipse.ui.views.ContentOutline" style="0">
+<fastViews>
+<view id="org.eclipse.ui.views.ContentOutline" ratio="0.29814324"/>
+</fastViews>
+</fastViewBar>
+</fastViewBars>
+<layout>
+<mainWindow>
+<info folder="true" part="left">
+<folder activePageID="org.eclipse.ui.navigator.ProjectExplorer" appearance="2" expanded="2">
+<page content="org.eclipse.ui.navigator.ProjectExplorer" label="Project Explorer"/>
+<page content="com.windriver.ide.ui.project.WRFileView" label="LabelNotFound"/>
+<page content="org.eclipse.debug.ui.DebugView" label="LabelNotFound"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+</presentation>
+</folder>
+</info>
+<info folder="true" part="stickyFolderRight" ratio="0.75" ratioLeft="1347" ratioRight="449" relationship="2" relative="left">
+<folder appearance="2" expanded="2">
+<page content="org.eclipse.help.ui.HelpView" label="LabelNotFound"/>
+<page content="org.eclipse.ui.internal.introview" label="LabelNotFound"/>
+<page content="org.eclipse.ui.cheatsheets.views.CheatSheetView" label="LabelNotFound"/>
+</folder>
+</info>
+<info part="org.eclipse.ui.editorss" ratio="0.17582418" ratioLeft="320" ratioRight="1500" relationship="2" relative="left"/>
+<info folder="true" part="bottom" ratio="0.6745946" ratioLeft="624" ratioRight="301" relationship="4" relative="org.eclipse.ui.editorss">
+<folder activePageID="com.windriver.ide.ui.build.WRBuildConsoleView" appearance="2" expanded="2">
+<page content="org.eclipse.ui.views.TaskList" label="Tasks"/>
+<page content="org.eclipse.tm.terminal.view.TerminalView" label="Terminal 1"/>
+<page content="com.windriver.ide.ui.build.WRBuildConsoleView" label="Build Console"/>
+<page content="org.eclipse.search.ui.views.SearchView" label="Search"/>
+<page content="org.eclipse.cdt.ui.callHierarchy" label="Call Hierarchy"/>
+<page content="com.windriver.ide.target.ui.TargetConsoleView" label="Target Consoles"/>
+<page content="org.eclipse.pde.runtime.LogView" label="LabelNotFound"/>
+<page content="com.windriver.ide.common.ui.terminal.TerminalConsoleView" label="LabelNotFound"/>
+<page content="com.windriver.ide.ocd.ui.command.TerminalView" label="LabelNotFound"/>
+<page content="com.windriver.ide.target.ui.dfw.WRDFWInfoRetrieveView" label="LabelNotFound"/>
+<page content="com.windriver.ide.target.ui.wtx.WRWTXRegistryView" label="LabelNotFound"/>
+<page content="com.windriver.ide.terminal.amio.AMIOConsoleView" label="LabelNotFound"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+<part id="1"/>
+<part id="2"/>
+<part id="3"/>
+<part id="4"/>
+<part id="5"/>
+</presentation>
+</folder>
+</info>
+<info folder="true" part="right" ratio="0.75474006" ratioLeft="1234" ratioRight="401" relationship="2" relative="org.eclipse.ui.editorss">
+<folder appearance="2" expanded="2">
+<page content="org.eclipse.ui.views.ContentOutline" label="LabelNotFound"/>
+<page content="com.windriver.analysis.ui.views.MADetailsView" label="LabelNotFound"/>
+<page content="com.windriver.ide.launch.ui.DebugSymbolBrowserView" label="LabelNotFound"/>
+<page content="org.eclipse.debug.ui.BreakpointView" label="LabelNotFound"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory"/>
+</folder>
+</info>
+<info folder="true" part="leftbottom" ratio="0.6745946" ratioLeft="624" ratioRight="301" relationship="4" relative="left">
+<folder activePageID="org.eclipse.rse.ui.view.systemView" appearance="2" expanded="2">
+<page content="org.eclipse.rse.ui.view.systemView" label="Remote Systems"/>
+<page content="com.windriver.ide.debug.ui.osobjects.KOView" label="LabelNotFound"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+</presentation>
+</folder>
+</info>
+</mainWindow>
+</layout>
+</perspective>
+</perspectives>
+<workingSets/>
+<navigationHistory>
+<editors>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/src/mac.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_uplink.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/wnl/mac_com.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/wnl/wnc_rrm_res_proc.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_main_task.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_downlink.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/src/main.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_rtt.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_time_control.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_task_init.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/gpio/fmql_gpio.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/src/mac.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/wnl/wnc_rrm_res_proc.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_task_init.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_main_task.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_uplink.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/src/main.h"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_downlink.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_frequency_hopper.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_frequency_hopper.h"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_uplink.c"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/mac_frequency_hopper.h"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" path="/LS0905PSPro/mac/hm_time_control.c"/>
+</editors>
+<item historyLabel="hm_uplink.c" index="1">
+<position info="not_deleted" x="82557" y="11"/>
+</item>
+<item historyLabel="mac_com.c" index="2">
+<position info="not_deleted" x="3192" y="16"/>
+</item>
+<item historyLabel="mac_com.c" index="2">
+<position info="not_deleted" x="3489" y="14"/>
+</item>
+<item historyLabel="wnc_rrm_res_proc.c" index="3">
+<position info="not_deleted" x="729" y="14"/>
+</item>
+<item historyLabel="wnc_rrm_res_proc.c" index="3">
+<position info="not_deleted" x="29541" y="14"/>
+</item>
+<item historyLabel="wnc_rrm_res_proc.c" index="3">
+<position info="not_deleted" x="29313" y="0"/>
+</item>
+<item historyLabel="wnc_rrm_res_proc.c" index="3">
+<position info="not_deleted" x="29369" y="0"/>
+</item>
+<item historyLabel="mac_com.c" index="2">
+<position info="not_deleted" x="3489" y="14"/>
+</item>
+<item historyLabel="mac.c" index="0">
+<position info="not_deleted" x="348" y="0"/>
+</item>
+<item historyLabel="hm_uplink.c" index="1">
+<position info="not_deleted" x="84602" y="9"/>
+</item>
+<item historyLabel="mac_main_task.c" index="4">
+<position info="not_deleted" x="1801" y="0"/>
+</item>
+<item historyLabel="hm_downlink.c" index="5">
+<position info="not_deleted" x="55070" y="17"/>
+</item>
+<item historyLabel="main.c" index="6">
+<position info="not_deleted" x="2983" y="0"/>
+</item>
+<item historyLabel="hm_rtt.c" index="7">
+<position info="not_deleted" x="4000" y="0"/>
+</item>
+<item historyLabel="hm_rtt.c" index="7">
+<position info="not_deleted" x="7245" y="0"/>
+</item>
+<item historyLabel="hm_time_control.c" index="8">
+<position info="not_deleted" x="4896" y="28"/>
+</item>
+<item historyLabel="hm_time_control.c" index="8">
+<position info="not_deleted" x="44374" y="0"/>
+</item>
+<item historyLabel="hm_time_control.c" index="8">
+<position info="not_deleted" x="44075" y="11"/>
+</item>
+<item historyLabel="hm_time_control.c" index="8">
+<position info="not_deleted" x="3525" y="11"/>
+</item>
+<item historyLabel="hm_time_control.c" index="8">
+<position info="not_deleted" x="44378" y="0"/>
+</item>
+<item historyLabel="hm_rtt.c" index="7">
+<position info="not_deleted" x="10640" y="0"/>
+</item>
+<item historyLabel="main.c" index="6">
+<position info="not_deleted" x="2382" y="8"/>
+</item>
+<item historyLabel="mac_task_init.c" index="9">
+<position info="not_deleted" x="1382" y="0"/>
+</item>
+<item historyLabel="fmql_gpio.c" index="10">
+<position info="not_deleted" x="393" y="0"/>
+</item>
+<item historyLabel="mac.c" index="11">
+<position info="not_deleted" x="348" y="0"/>
+</item>
+<item historyLabel="wnc_rrm_res_proc.c" index="12">
+<position info="not_deleted" x="29369" y="0"/>
+</item>
+<item historyLabel="mac_task_init.c" index="13">
+<position info="not_deleted" x="1382" y="0"/>
+</item>
+<item historyLabel="mac_main_task.c" index="14">
+<position info="not_deleted" x="1696" y="0"/>
+</item>
+<item historyLabel="hm_uplink.c" index="15">
+<position info="not_deleted" x="82281" y="0"/>
+</item>
+<item historyLabel="hm_uplink.c" index="15">
+<position info="not_deleted" x="83249" y="9"/>
+</item>
+<item historyLabel="hm_uplink.c" index="15">
+<position info="not_deleted" x="83820" y="0"/>
+</item>
+<item historyLabel="hm_uplink.c" index="15">
+<position info="not_deleted" x="82296" y="14"/>
+</item>
+<item historyLabel="main.h" index="16">
+<position info="not_deleted" x="8843" y="11"/>
+</item>
+<item historyLabel="main.h" index="16">
+<position info="not_deleted" x="9120" y="9"/>
+</item>
+<item historyLabel="hm_downlink.c" index="17">
+<position info="not_deleted" x="54910" y="0"/>
+</item>
+<item historyLabel="mac_frequency_hopper.c" index="18">
+<position info="not_deleted" x="30378" y="18"/>
+</item>
+<item historyLabel="mac_frequency_hopper.h" index="19">
+<position info="not_deleted" x="0" y="0"/>
+</item>
+<item historyLabel="mac_frequency_hopper.c" index="18">
+<position info="not_deleted" x="30378" y="18"/>
+</item>
+<item historyLabel="mac_frequency_hopper.h" index="19">
+<position info="not_deleted" x="0" y="0"/>
+</item>
+<item historyLabel="mac_frequency_hopper.c" index="18">
+<position info="not_deleted" x="30378" y="18"/>
+</item>
+<item historyLabel="hm_uplink.c" index="20">
+<position info="not_deleted" x="84495" y="9"/>
+</item>
+<item historyLabel="hm_uplink.c" index="20">
+<position info="not_deleted" x="83518" y="20"/>
+</item>
+<item historyLabel="hm_uplink.c" index="20">
+<position info="not_deleted" x="88810" y="20"/>
+</item>
+<item historyLabel="mac_frequency_hopper.h" index="21">
+<position info="not_deleted" x="0" y="0"/>
+</item>
+<item historyLabel="hm_uplink.c" index="20">
+<position info="not_deleted" x="84517" y="0"/>
+</item>
+<item historyLabel="hm_time_control.c" index="22">
+<position info="not_deleted" x="44378" y="0"/>
+</item>
+<item historyLabel="hm_time_control.c" index="22">
+<position info="not_deleted" x="3530" y="0"/>
+</item>
+<item historyLabel="hm_time_control.c" index="22">
+<position info="not_deleted" x="44075" y="11"/>
+</item>
+<item historyLabel="hm_uplink.c" index="20">
+<position info="not_deleted" x="83999" y="0"/>
+</item>
+<item active="true" historyLabel="hm_uplink.c" index="20">
+<position info="not_deleted" x="23853" y="19"/>
+</item>
+</navigationHistory>
+<input factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/" type="8"/>
+</page>
+<workbenchWindowAdvisor/>
+<actionBarAdvisor/>
+<trimLayout>
+<trimArea IMemento.internal.id="131072">
+<trimItem IMemento.internal.id="right"/>
+</trimArea>
+<trimArea IMemento.internal.id="128">
+<trimItem IMemento.internal.id="org.eclipse.ui.internal.WorkbenchWindow.topBar"/>
+</trimArea>
+<trimArea IMemento.internal.id="1024">
+<trimItem IMemento.internal.id="org.eclise.ui.internal.FastViewBar"/>
+<trimItem IMemento.internal.id="com.windriver.ide.debug.ui.StatusToolbarRunControlLocationInfoContribution.STATUS"/>
+<trimItem IMemento.internal.id="org.eclipse.jface.action.StatusLineManager"/>
+<trimItem IMemento.internal.id="org.eclipse.ui.internal.HeapStatus"/>
+<trimItem IMemento.internal.id="org.eclipse.ui.internal.progress.ProgressRegion"/>
+</trimArea>
+</trimLayout>
+</window>
+<mruList>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="mac_frequency_hopper.h" tooltip="LS0905PSPro/mac/mac_frequency_hopper.h">
+<persistable path="/LS0905PSPro/mac/mac_frequency_hopper.h"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="mac_task_init.h" tooltip="LS0905PSPro/mac/mac_task_init.h">
+<persistable path="/LS0905PSPro/mac/mac_task_init.h"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="hl_com.h" tooltip="LS0905PSPro/wnl/hl_com.h">
+<persistable path="/LS0905PSPro/wnl/hl_com.h"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="wnc_rrm_res_proc.c" tooltip="LS0905PSPro/wnl/wnc_rrm_res_proc.c">
+<persistable path="/LS0905PSPro/wnl/wnc_rrm_res_proc.c"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="mac_com.c" tooltip="LS0905PSPro/wnl/mac_com.c">
+<persistable path="/LS0905PSPro/wnl/mac_com.c"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="mac.c" tooltip="LS0905PSPro/src/mac.c">
+<persistable path="/LS0905PSPro/src/mac.c"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="spinLockLib.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\spinLockLib.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\spinLockLib.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="cpusetCommon.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\cpusetCommon.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\cpusetCommon.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="b_cpuset_t.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\base\b_cpuset_t.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\base\b_cpuset_t.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="taskLibCommon.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\taskLibCommon.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\taskLibCommon.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="wvBufferP.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\private\wvBufferP.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\private\wvBufferP.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="taskLib.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\taskLib.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\taskLib.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.cdt.ui.ExternalEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="sockLib.h" tooltip="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\wrn\coreip\sockLib.h">
+<persistable path="E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\vxworks-6.9\target\h\wrn\coreip\sockLib.h" project="LS0905PSPro"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="fmsh_ps_parameters.h" tooltip="LS0905PSPro/gpio/fmsh_ps_parameters.h">
+<persistable path="/LS0905PSPro/gpio/fmsh_ps_parameters.h"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.cdt.ui.editor.CEditor" name="fmql_gpio.c" tooltip="LS0905PSPro/gpio/fmql_gpio.c">
+<persistable path="/LS0905PSPro/gpio/fmql_gpio.c"/>
+</file>
+</mruList>
+</workbench>

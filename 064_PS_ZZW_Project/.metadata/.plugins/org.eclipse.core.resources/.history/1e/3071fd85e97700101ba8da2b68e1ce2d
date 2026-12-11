@@ -1,0 +1,14 @@
+#ifndef __INCxlnx_zynq7kh
+#define __INCxlnx_zynq7kh
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+void vBramWrite(unsigned int offset, unsigned int value);
+unsigned int uwBramRead(unsigned int offset);
+
+#endif //_BRAM_H_
+
+
+#endif    

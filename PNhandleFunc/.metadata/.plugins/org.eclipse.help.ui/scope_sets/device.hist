@@ -1,0 +1,4 @@
+#Tue Dec 03 17:03:28 CST 2024
+__DEFAULT__=false
+org.eclipse.help.ui.localSearch.master=true
+expression=device

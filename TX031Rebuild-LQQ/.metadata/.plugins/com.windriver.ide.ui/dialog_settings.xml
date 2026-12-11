@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SAIspCalculatorDialog">
+	</section>
+	<section name="SYIspCalculatorDialog">
+		<item value="E:/vxworksProject/TX031Rebuild-LQQ/appgpsrecv/web_function/src" key="Folder.lastUsedPath"/>
+	</section>
+	<section name="SAProperties">
+	</section>
+	<section name="WRProjectWizard">
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_USER"/>
+		<item value="bspvts" key="BSPVTSOptionsDialog.BSPVTS_SUITE"/>
+		<item value="false" key="BSPVTSOptionsDialog.BSPVTS_USE_BARCODE"/>
+		<item value="false" key="BSPVTSOptionsDialog.BSPVTS_ENABLED"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_TIMEOUT"/>
+		<item value="ELF (default)" key="WRSetupBSPPage.SELECTED_FORMAT"/>
+		<item value="xlnx_zynq7k_test1" key="AbstractImageSetupPage.SELECTED_BSP"/>
+		<item value="diab" key="AbstractImageSetupPage.SELECTED_TC"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_HOSTIP"/>
+		<item value="System Image" key="WRGenericProjectWizardBuildTypePage.STORE_SELECTED_BUILD_TYPE"/>
+		<item value="Compressed (default)" key="WRSetupBSPPage.SELECTED_STYLE"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_HOST"/>
+		<item value="vxworks-6.9" key="WRGenericProjectWizardBuildTypePage.STORE_SELECTED_PLATFORM"/>
+		<item value="vxworks-6.9" key="WRTargetOSWizardPage.STORE_SELECTED_PLATFORM"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_PASSWORD"/>
+		<item value="" key="VIPSetupScreen.SELECTED_VSB"/>
+		<list key="WRWizardNewProjectCreationPage.STORE_PROJECT_LOCATION">
+			<item value="E:\vxworksProject\TX031Rebuild-LQQ\11111111111"/>
+			<item value="E:\vxworksProject\TX031Rebuild-LQQ\zzw_project_test"/>
+			<item value="E:\vxworksProject\TX031Rebuild-LQQ\zynqApp"/>
+			<item value="E:\vxworksProject\TX031Rebuild-LQQ\imageProject1"/>
+			<item value="E:\vxworksProject\TX031Rebuild-LQQ\zynqVipProjectV2"/>
+		</list>
+	</section>
+	<section name="class com.windriver.ide.ui.staticanalysis.ispwizard.WRStoreGeneratedIncludesPage">
+	</section>
+	<section name="unchecked-vars">
+		<item value="false" key="show.inactiveIncludes"/>
+		<item value="true" key="hide.inactiveSystemIncludes"/>
+		<item value="false" key="hide.systemIncludes"/>
+		<item value="false" key="hide.followWorkspaceExternalIncludes"/>
+	</section>
+</section>

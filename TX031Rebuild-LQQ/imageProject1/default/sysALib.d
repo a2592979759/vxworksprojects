@@ -1,0 +1,36 @@
+sysALib.o: \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/config/xlnx_zynq7k_test1/sysALib.s \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/vxWorks.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/vxWorksCommon.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/types/vxCpu.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/types/vxArch.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/archArm.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/vsbConfig.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/h/config/vsbConfig.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/h/config/autoconf.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/arm.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/asm.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/asmArm.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/archArmCommon.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/tool/diab/toolMacros.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/tool/common/private/toolMacrosP.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/version.h \
+  ../prjComps.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/regs.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/regsArm.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/mmuArmLib.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/mmuCortexA8Lib.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/memLib.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/vwModNum.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/mmuArmArch6PalLib.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/cacheArmArch7.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/sysLib.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/config/xlnx_zynq7k_test1/config.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/config/comps/src/configAll.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/smLib.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/vme.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/iv.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/arch/arm/ivArm.h \
+  E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/config/xlnx_zynq7k_test1/xlnx_zynq7k.h \
+  ../prjParams.h
+

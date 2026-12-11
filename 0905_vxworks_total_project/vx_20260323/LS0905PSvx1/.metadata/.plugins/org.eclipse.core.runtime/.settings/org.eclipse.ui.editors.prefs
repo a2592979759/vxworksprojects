@@ -1,0 +1,8 @@
+AbstractTextEditor.Color.FindScope=255,0,0
+currentLineColor=255,255,128
+eclipse.preferences.version=1
+lineNumberColor=192,192,192
+lineNumberRuler=true
+overviewRuler_migration=migrated_3.1
+printMarginColor=255,255,255
+spacesForTabs=true

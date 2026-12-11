@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="WRProjectWizard">
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_USER"/>
+		<item value="bspvts" key="BSPVTSOptionsDialog.BSPVTS_SUITE"/>
+		<item value="false" key="BSPVTSOptionsDialog.BSPVTS_USE_BARCODE"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_HOST"/>
+		<item value="false" key="BSPVTSOptionsDialog.BSPVTS_ENABLED"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_TIMEOUT"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_PASSWORD"/>
+		<item value="" key="BSPVTSOptionsDialog.BSPVTS_HOSTIP"/>
+		<item value="gnu" key="AbstractImageSetupPage.SELECTED_TC"/>
+		<item value="xlnx_zynq7k" key="AbstractImageSetupPage.SELECTED_BSP"/>
+		<item value="" key="VIPSetupScreen.SELECTED_VSB"/>
+		<list key="WRWizardNewProjectCreationPage.STORE_PROJECT_LOCATION">
+			<item value="E:\vxworksProject\PNhandleFunc\vip1"/>
+			<item value="E:\vxworksProject\PNhandleFunc\testVip"/>
+			<item value="E:\vxworksProject\PNhandleFunc\pnfunc"/>
+		</list>
+	</section>
+</section>

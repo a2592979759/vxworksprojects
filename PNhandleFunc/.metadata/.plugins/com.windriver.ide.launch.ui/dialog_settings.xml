@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="com.windriver.ide.launch.ui.context.WRFlatCompositeLaunchContextSelectorMediatorPage">
+		<section name="com.windriver.ide.launch.ui.context.WRFlatCompositeLaunchContextSelectorMediatorPage$WRFlatCompositeLaunchContextSelectorControl">
+			<item value="false" key="main - pnfunc.out - vxsim0.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - pnfunc.out - vxsim0.hideUnconnected"/>
+		</section>
+	</section>
+	<section name="DebugSymbolBrowserView">
+		<item value="135360" key="DebugSymbolBrowserViewParticipant.FilterSettings"/>
+		<item value="true" key="DebugSymbolBrowserViewParticipant.ActiveDebugSession"/>
+	</section>
+	<section name="WRLaunchConfigSelectionDialog.com.windriver.ide.launch.vxworks6.tmRunTask">
+		<item value="false" key="new"/>
+		<item value="false" key="duplicate"/>
+		<item value="false" key="edit"/>
+		<item value="true" key="launch"/>
+	</section>
+	<section name="com.windriver.ide.launch.ui.context.WRCompositeContextSelectorTab">
+		<section name="com.windriver.ide.launch.ui.tabs.vxworks.kerneltask.WRVxWorksKernelTaskConfiguratorMediatorPage">
+		</section>
+	</section>
+	<section name="WRVxWorksKernelTaskEntryPointSelectionDialog">
+	</section>
+</section>

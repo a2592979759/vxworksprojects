@@ -1,0 +1,1435 @@
+Document file - DO NOT EDIT
+
+<BEGIN> BSP
+xlnx_zynq7k
+<END>
+
+<BEGIN> BSP_DIR
+$(PRJ_DIR)/../xlnx_zynq7k
+<END>
+
+<BEGIN> BSP_MACROS
+
+<END>
+
+<BEGIN> BUILD_RULE_bootrom.bin
+{bootrom.bin: bootrom} {- @ $(RM) $@} {$(EXTRACT_BIN) -O binary bootrom $@}
+<END>
+
+<BEGIN> BUILD_RULE_bootrom_res.bin
+{bootrom_res.bin: \
+	bootrom_res} \
+	{- \
+	@ \
+	$(RM) \
+	$@} \
+	{$(EXTRACT_BIN) \
+	-O \
+	binary \
+	bootrom_res \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_bootrom_uncmp.bin
+{bootrom_uncmp.bin: \
+	bootrom_uncmp} \
+	{- \
+	@ \
+	$(RM) \
+	$@} \
+	{$(EXTRACT_BIN) \
+	-O \
+	binary \
+	bootrom_uncmp \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_linkSyms.o
+{linkSyms.o \
+	: \
+	$(PRJ_DIR)/linkSyms.c} \
+	{$(CC) \
+	$(OPTION_OBJECT_ONLY) \
+	$(CFLAGS) \
+	$(CFLAGS_OPTIONS_ALL) \
+	$(PROJECT_BSP_FLAGS_EXTRA) \
+	$(PRJ_DIR)/linkSyms.c \
+	-o \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_prjConfig.o
+{prjConfig.o \
+	: \
+	$(PRJ_DIR)/prjConfig.c} \
+	{$(CC) \
+	$(OPTION_OBJECT_ONLY) \
+	$(CFLAGS) \
+	$(CFLAGS_OPTIONS_ALL) \
+	$(PROJECT_BSP_FLAGS_EXTRA) \
+	$(PRJ_DIR)/prjConfig.c \
+	-o \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_romInit.o
+{romInit.o \
+	: \
+	$(BSP_DIR)/romInit.s \
+	} \
+	{$(CC) \
+	$(OPTION_OBJECT_ONLY) \
+	$(CFLAGS_AS) \
+	$(CFLAGS_AS_OPTIONS_ALL) \
+	$(PROJECT_BSP_FLAGS_EXTRA) \
+	$(ROM_FLAGS_EXTRA) \
+	$< \
+	-o \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_romStart.o
+{romStart.o \
+	: \
+	$(TGT_DIR)/config/comps/src/romStart.c \
+	} \
+	{$(CC) \
+	$(OPTION_OBJECT_ONLY) \
+	$(CFLAGS) \
+	$(CFLAGS_OPTIONS_ALL) \
+	$(PROJECT_BSP_FLAGS_EXTRA) \
+	$(ROM_FLAGS_EXTRA) \
+	$< \
+	-o \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_sysALib.o
+{sysALib.o \
+	: \
+	$(BSP_DIR)/sysALib.s} \
+	{$(AS) \
+	$(OPTION_OBJECT_ONLY) \
+	$(CFLAGS_AS) \
+	$(CFLAGS_AS_OPTIONS_ALL) \
+	$(PROJECT_BSP_FLAGS_EXTRA) \
+	$(BSP_DIR)/sysALib.s \
+	-o \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_sysLib.o
+{sysLib.o \
+	: \
+	$(BSP_DIR)/sysLib.c} \
+	{$(CC) \
+	$(OPTION_OBJECT_ONLY) \
+	$(CFLAGS) \
+	$(CFLAGS_OPTIONS_ALL) \
+	$(PROJECT_BSP_FLAGS_EXTRA) \
+	$(BSP_DIR)/sysLib.c \
+	-o \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_vxWorks.res_rom.bin
+{vxWorks.res_rom.bin: \
+	vxWorks.res_rom} \
+	{- \
+	@ \
+	$(RM) \
+	$@} \
+	{$(EXTRACT_BIN) \
+	-O \
+	binary \
+	vxWorks.res_rom \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_vxWorks.res_rom_nosym.bin
+{vxWorks.res_rom_nosym.bin: \
+	vxWorks.res_rom_nosym} \
+	{- \
+	@ \
+	$(RM) \
+	$@} \
+	{$(EXTRACT_BIN) \
+	-O \
+	binary \
+	vxWorks.res_rom_nosym \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_vxWorks.st_rom.bin
+{vxWorks.st_rom.bin: \
+	vxWorks.st_rom} \
+	{- \
+	@ \
+	$(RM) \
+	$@} \
+	{$(EXTRACT_BIN) \
+	-O \
+	binary \
+	vxWorks.st_rom \
+	$@}
+<END>
+
+<BEGIN> BUILD_RULE_vxWorks_rom.bin
+{vxWorks_rom.bin: \
+	vxWorks_rom} \
+	{- \
+	@ \
+	$(RM) \
+	$@} \
+	{$(EXTRACT_BIN) \
+	-O \
+	binary \
+	vxWorks_rom \
+	$@}
+<END>
+
+<BEGIN> BUILD_SOURCE_ENABLE
+0
+<END>
+
+<BEGIN> BUILD__CURRENT
+default_romCompress
+<END>
+
+<BEGIN> BUILD__LIST
+default default_rom default_romCompress default_romResident
+<END>
+
+<BEGIN> BUILD_default_MACRO_AS
+ccarm
+<END>
+
+<BEGIN> BUILD_default_MACRO_BOOT_EXTRA
+
+<END>
+
+<BEGIN> BUILD_default_MACRO_CC
+ccarm
+<END>
+
+<BEGIN> BUILD_default_MACRO_CFLAGS_AS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-xassembler-with-cpp \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_MACRO_CFLAGS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-Wall \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_MACRO_EXTRA_DEFINE
+-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET
+<END>
+
+<BEGIN> BUILD_default_MACRO_EXTRA_INCLUDE
+-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain
+<END>
+
+<BEGIN> BUILD_default_MACRO_EXTRA_MODULES
+$(SUB_TARGETS)
+<END>
+
+<BEGIN> BUILD_default_MACRO_LD_LINK_PATH
+-L$(VSB_DIR)/arm/ARMARCH7/gnu_standard \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common
+<END>
+
+<BEGIN> BUILD_default_MACRO_LIBS
+$(VX_OS_LIBS)
+<END>
+
+<BEGIN> BUILD_default_MACRO_OPTION_DEPEND
+-M -w
+<END>
+
+<BEGIN> BUILD_default_MACRO_OPTION_LANG_C
+-xc
+<END>
+
+<BEGIN> BUILD_default_MACRO_RAM_HIGH_ADRS
+01000000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_MACRO_RAM_LOW_ADRS
+00200000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_MACRO_RELEASE_CMD
+bootrom.bin
+<END>
+
+<BEGIN> BUILD_default_MACRO_ROM_SIZE
+00200000 # number of bytes of ROM space
+<END>
+
+<BEGIN> BUILD_default_MACRO_ROM_TEXT_ADRS
+0fc00000 # ROM entry address
+<END>
+
+<BEGIN> BUILD_default_MACRO_USER_CFLAGS
+<put your custom flags here>
+<END>
+
+<BEGIN> BUILD_default_MACRO_USE_USER_FLAGS
+NO
+<END>
+
+<BEGIN> BUILD_default_MACRO_VFPVARIANT
+VFPv3
+<END>
+
+<BEGIN> BUILD_default_MACRO_VMA_START
+0x$(ROM_TEXT_ADRS)
+<END>
+
+<BEGIN> BUILD_default_RO_DEPEND_PATH
+{$(TGT_DIR)/h} \
+	{$(TGT_DIR)/src} \
+	{$(TGT_DIR)/config} \
+	{$(TGT_DIR)/h/wrn/coreip}
+<END>
+
+<BEGIN> BUILD_default_TC
+::tc_ARMARCH7gnu
+<END>
+
+<BEGIN> BUILD_default_romCompress_BUILDRULE
+vxWorks_romCompress
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_AS
+ccarm
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_BOOT_EXTRA
+
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_CC
+ccarm
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_CFLAGS_AS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-xassembler-with-cpp \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_CFLAGS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-Wall \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_EXTRA_DEFINE
+-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_EXTRA_INCLUDE
+-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_EXTRA_MODULES
+$(SUB_TARGETS)
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_LD_LINK_PATH
+-L$(VSB_DIR)/arm/ARMARCH7/gnu_standard \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_LIBS
+$(VX_OS_LIBS)
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_OPTION_DEPEND
+-M -w
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_OPTION_LANG_C
+-xc
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_RAM_HIGH_ADRS
+01000000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_RAM_LOW_ADRS
+00200000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_RELEASE_CMD
+bootrom.bin
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_ROM_SIZE
+00200000 # number of bytes of ROM space
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_ROM_TEXT_ADRS
+0fc00000 # ROM entry address
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_USER_CFLAGS
+<put your custom flags here>
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_USE_USER_FLAGS
+NO
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_VFPVARIANT
+VFPv3
+<END>
+
+<BEGIN> BUILD_default_romCompress_MACRO_VMA_START
+0x$(ROM_TEXT_ADRS)
+<END>
+
+<BEGIN> BUILD_default_romCompress_RO_DEPEND_PATH
+{$(TGT_DIR)/h} \
+	{$(TGT_DIR)/src} \
+	{$(TGT_DIR)/config} \
+	{$(TGT_DIR)/h/wrn/coreip}
+<END>
+
+<BEGIN> BUILD_default_romCompress_TC
+::tc_ARMARCH7gnu
+<END>
+
+<BEGIN> BUILD_default_romResident_BUILDRULE
+vxWorks_romResident
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_AS
+ccarm
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_BOOT_EXTRA
+
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_CC
+ccarm
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_CFLAGS_AS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-xassembler-with-cpp \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_CFLAGS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-Wall \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_EXTRA_DEFINE
+-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_EXTRA_INCLUDE
+-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_EXTRA_MODULES
+$(SUB_TARGETS)
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_LD_LINK_PATH
+-L$(VSB_DIR)/arm/ARMARCH7/gnu_standard \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_LIBS
+$(VX_OS_LIBS)
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_OPTION_DEPEND
+-M -w
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_OPTION_LANG_C
+-xc
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_RAM_HIGH_ADRS
+01000000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_RAM_LOW_ADRS
+00200000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_RELEASE_CMD
+bootrom.bin
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_ROM_SIZE
+00200000 # number of bytes of ROM space
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_ROM_TEXT_ADRS
+0fc00000 # ROM entry address
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_USER_CFLAGS
+<put your custom flags here>
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_USE_USER_FLAGS
+NO
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_VFPVARIANT
+VFPv3
+<END>
+
+<BEGIN> BUILD_default_romResident_MACRO_VMA_START
+0x$(ROM_TEXT_ADRS)
+<END>
+
+<BEGIN> BUILD_default_romResident_RO_DEPEND_PATH
+{$(TGT_DIR)/h} \
+	{$(TGT_DIR)/src} \
+	{$(TGT_DIR)/config} \
+	{$(TGT_DIR)/h/wrn/coreip}
+<END>
+
+<BEGIN> BUILD_default_romResident_TC
+::tc_ARMARCH7gnu
+<END>
+
+<BEGIN> BUILD_default_rom_BUILDRULE
+vxWorks_rom
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_AS
+ccarm
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_BOOT_EXTRA
+
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_CC
+ccarm
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_CFLAGS_AS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-xassembler-with-cpp \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_CFLAGS_PROJECT
+-g \
+	-fno-builtin \
+	-t7 \
+	-mfpu=vfp \
+	-mfloat-abi=softfp \
+	-ansi \
+	-fno-zero-initialized-in-bss \
+	-Wall \
+	-I$(TGT_DIR)/config/all \
+	-I$(TGT_DIR)/h \
+	-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain \
+	-I. \
+	-I$(TGT_DIR)/h/wrn/coreip \
+	-I$(TGT_DIR)/src/config \
+	-I$(TGT_DIR)/config/comps/src \
+	-I$(TGT_DIR)/config/comps/src/dosfs2 \
+	-I$(TGT_DIR)/src/drv \
+	-I$(TGT_DIR)/src/hwif/h \
+	-DCPU=_VX_ARMARCH7 \
+	-DTOOL_FAMILY=gnu \
+	-DTOOL=gnu \
+	-D_WRS_KERNEL \
+	-DARMEL \
+	-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET \
+	-D_WRS_VX_SMP \
+	-D_VSB_CONFIG_FILE=\"$(VSB_CONFIG_FILE)\" \
+	-I$(VSB_INCLUDE_DIR)
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_EXTRA_DEFINE
+-DCPU_CORTEXA8 \
+	-DARMMMU=ARMMMU_CORTEXA8 \
+	-DARMCACHE=ARMCACHE_CORTEXA8 \
+	-DARM_USE_VFP \
+	-DIP_PORT_VXWORKS=69 \
+	-DINET
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_EXTRA_INCLUDE
+-I$(WIND_HOME)/components/windml-5.3/h \
+	-I$(WIND_HOME)/components/webservices-1.8/h \
+	-I$(WIND_HOME)/components/webcli-4.9/target/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/hostfs/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/agent/src/tcflib \
+	-I$(WIND_HOME)/components/stacktrace-1.0/include \
+	-I$(WIND_HOME)/components/opc-3.2/h \
+	-I$(WIND_HOME)/components/dcom-2.3/h \
+	-I$(WIND_HOME)/components/cafe-0.1/hpc/include \
+	-I$(WIND_HOME)/components/cafe-0.1/cafe/include \
+	-I$(WIND_HOME)/components/cafe-0.1/vxworks/include \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/src \
+	-I$(WIND_HOME)/components/windml-5.3/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/tcf_agent-1.4/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/stacktrace-1.0/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/ip_net2-6.9/osconfig/vxworks/h \
+	-I$(WIND_HOME)/components/cafe-0.1/osconfig/vxworks/h \
+	-I$(TGT_DIR)/src/hwif \
+	-I$(TGT_DIR)/src/hwif/h \
+	@./ipcom_ipdomain
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_EXTRA_MODULES
+$(SUB_TARGETS)
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_LD_LINK_PATH
+-L$(VSB_DIR)/arm/ARMARCH7/gnu_standard \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(VSB_DIR)/arm/ARMARCH7/gnu \
+	-L$(VSB_DIR)/arm/ARMARCH7/common \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WS_ROOT_DIR)/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/gnu \
+	-L$(WIND_HOME)/components/obj/vxworks-6.9/krnl/lib_smp/arm/ARMARCH7/common
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_LIBS
+$(VX_OS_LIBS)
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_OPTION_DEPEND
+-M -w
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_OPTION_LANG_C
+-xc
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_RAM_HIGH_ADRS
+01000000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_RAM_LOW_ADRS
+00200000 # RAM text/data address
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_RELEASE_CMD
+bootrom.bin
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_ROM_SIZE
+00200000 # number of bytes of ROM space
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_ROM_TEXT_ADRS
+0fc00000 # ROM entry address
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_USER_CFLAGS
+<put your custom flags here>
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_USE_USER_FLAGS
+NO
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_VFPVARIANT
+VFPv3
+<END>
+
+<BEGIN> BUILD_default_rom_MACRO_VMA_START
+0x$(ROM_TEXT_ADRS)
+<END>
+
+<BEGIN> BUILD_default_rom_RO_DEPEND_PATH
+{$(TGT_DIR)/h} \
+	{$(TGT_DIR)/src} \
+	{$(TGT_DIR)/config} \
+	{$(TGT_DIR)/h/wrn/coreip}
+<END>
+
+<BEGIN> BUILD_default_rom_TC
+::tc_ARMARCH7gnu
+<END>
+
+<BEGIN> COMPONENT_ERROR_STATUS
+1
+<END>
+
+<BEGIN> CORE_INFO_TYPE
+::prj_vxWorks
+<END>
+
+<BEGIN> CORE_INFO_VERSION
+4.2
+<END>
+
+<BEGIN> DEBUG
+0
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/linkSyms.c_customRule
+linkSyms.o
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/linkSyms.c_objects
+linkSyms.o
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/linkSyms.c_tool
+C/C++ compiler
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/prjConfig.c_customRule
+prjConfig.o
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/prjConfig.c_objects
+prjConfig.o
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/prjConfig.c_tool
+C/C++ compiler
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/usrAppInit.c_objects
+usrAppInit.o
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/usrAppInit.c_tool
+C/C++ compiler
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/usrRtpAppInit.c_objects
+usrRtpAppInit.o
+<END>
+
+<BEGIN> FILE_$(PRJ_DIR)/usrRtpAppInit.c_tool
+C/C++ compiler
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/romInit.s_BOOT_FILE
+TRUE
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/romInit.s_customRule
+romInit.o
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/romInit.s_objects
+romInit.o
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/romInit.s_tool
+assembler
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/sysALib.s_customRule
+sysALib.o
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/sysALib.s_objects
+sysALib.o
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/sysALib.s_tool
+assembler
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/sysLib.c_customRule
+sysLib.o
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/sysLib.c_objects
+sysLib.o
+<END>
+
+<BEGIN> FILE_$(BSP_DIR)/sysLib.c_tool
+C/C++ compiler
+<END>
+
+<BEGIN> FILE_$(TGT_DIR)/config/comps/src/romStart.c_BOOT_FILE
+TRUE
+<END>
+
+<BEGIN> FILE_$(TGT_DIR)/config/comps/src/romStart.c_customRule
+romStart.o
+<END>
+
+<BEGIN> FILE_$(TGT_DIR)/config/comps/src/romStart.c_objects
+romStart.o
+<END>
+
+<BEGIN> FILE_$(TGT_DIR)/config/comps/src/romStart.c_tool
+C/C++ compiler
+<END>
+
+<BEGIN> INITIAL_PROFILE
+PROFILE_BOOTAPP
+<END>
+
+<BEGIN> MAKEFILE
+Makefile.mk
+<END>
+
+<BEGIN> OS_NAME
+vxworks-6.9
+<END>
+
+<BEGIN> PROJECT_FILES
+$(BSP_DIR)/sysALib.s \
+	$(BSP_DIR)/sysLib.c \
+	$(BSP_DIR)/romInit.s \
+	$(TGT_DIR)/config/comps/src/romStart.c \
+	$(PRJ_DIR)/usrAppInit.c \
+	$(PRJ_DIR)/usrRtpAppInit.c \
+	$(PRJ_DIR)/prjConfig.c \
+	$(PRJ_DIR)/linkSyms.c
+<END>
+
+<BEGIN> VSB_DIR
+$(TGT_DIR)/lib_smp
+<END>
+
+<BEGIN> VXBUILD
+SMP
+<END>
+
+<BEGIN> VX_WIND_PLATFORM
+vxworks-6.9
+<END>
+
+<BEGIN> WCC__CDF_PATH
+$(TGT_DIR)/config/comps/vxWorks \
+	$(TGT_DIR)/config/comps/vxWorks/arch/arm \
+	$(TGT_DIR)/config/comps/vxWorks/tool/gnu \
+	$(BSP_DIR) \
+	$(PRJ_DIR)
+<END>
+
+<BEGIN> WCC__CURRENT
+xlnx_zynq7k
+<END>
+
+<BEGIN> WCC__LIST
+xlnx_zynq7k
+<END>
+
+<BEGIN> WCC__MXR_LIBS
+
+<END>
+
+<BEGIN> WCC_xlnx_zynq7k_COMPONENTS
+INCLUDE_USER_APPL DRV_SIO_ZYNQ7K DRV_ARM_GIC DRV_ARM_MPCORE_TIMER
+<END>
+
+<BEGIN> WCC_xlnx_zynq7k_IMPLICIT_COMPONENTS
+INCLUDE_MEMORY_CONFIG \
+	INCLUDE_CACHE_SUPPORT \
+	INCLUDE_MMU_BASIC \
+	INCLUDE_MMU_GLOBAL_MAP \
+	INCLUDE_SYSCLK_INIT \
+	INCLUDE_BSP_MACROS \
+	INCLUDE_CACHE_ENABLE \
+	INCLUDE_KERNEL \
+	INCLUDE_SEM_BINARY_CREATE \
+	INCLUDE_SYS_START \
+	INCLUDE_BOOT_HW_INIT \
+	INCLUDE_SYSHW_INIT \
+	INCLUDE_SYSHW_INIT2 \
+	INCLUDE_OFFSET_SYMBOLS \
+	INCLUDE_EDR_STUB \
+	INCLUDE_CLASS_LIB \
+	INCLUDE_SEM_LIB \
+	INCLUDE_ANSI_CTYPE \
+	INCLUDE_ANSI_ABS \
+	INCLUDE_ANSI_STRCMP \
+	INCLUDE_ANSI_LONGJMP \
+	INCLUDE_SIGNAL_ARCH \
+	INCLUDE_ANSI_STRLEN \
+	INCLUDE_MEM_MGR_BASIC \
+	INCLUDE_ANSI_STRCPY \
+	INCLUDE_ANSI_STDLIB_NUMBERS \
+	INCLUDE_TASK_CREATE_DELETE \
+	INCLUDE_BLIB \
+	INCLUDE_ANSI_MEMCHR \
+	INCLUDE_ANSI_MEMCPY \
+	INCLUDE_ANSI_MEMSET \
+	INCLUDE_ANSI_MEMCMP \
+	INCLUDE_ANSI_STRCAT \
+	INCLUDE_ANSI_STRNCAT \
+	INCLUDE_ANSI_STRNCPY \
+	INCLUDE_FORMATTED_OUT_BASIC \
+	INCLUDE_SEM_BINARY \
+	INCLUDE_OBJ_LIB \
+	INCLUDE_EXC_HANDLING \
+	INCLUDE_SEM_MUTEX \
+	INCLUDE_SEM_READ_WRITE \
+	INCLUDE_SEM_DELETE \
+	INCLUDE_SEM_READ_WRITE_CREATE \
+	INCLUDE_TASK_INFO \
+	INCLUDE_EXC_TASK \
+	INCLUDE_DLL \
+	INCLUDE_KERNEL_ARCH \
+	INCLUDE_Q_FIFO \
+	INCLUDE_Q_PRI_LIST \
+	INCLUDE_Q_PRI_BMAP \
+	INCLUDE_Q_PRI_DELTA \
+	INCLUDE_ATOMIC_OPERATORS \
+	INCLUDE_ISR_DEFER \
+	INCLUDE_LSTLIB \
+	INCLUDE_VXBUS \
+	INCLUDE_SLL \
+	INCLUDE_VX_TRADITIONAL_SCHEDULER \
+	INCLUDE_AVL_UINT_TREES \
+	INCLUDE_EVENTPOINT_STUB \
+	INCLUDE_IDLE_TASKS \
+	INCLUDE_CPC \
+	INCLUDE_SMP_INIT \
+	INCLUDE_SPINLOCK \
+	INCLUDE_VM_RTP \
+	INCLUDE_TIMER_SYS \
+	INCLUDE_SIO_UTILS \
+	INCLUDE_VXIPI \
+	INCLUDE_PLB_BUS \
+	INCLUDE_SMP_SCHED_DEFAULT_POLICY \
+	INCLUDE_INTCTLR_LIB \
+	INCLUDE_VXBUS_INIT \
+	INIT_HWMEMPOOL_GLOBAL \
+	INCLUDE_HWMEM_ALLOC \
+	INCLUDE_VXBUS_ACTIVATE \
+	INCLUDE_VXB_SYS_CLK \
+	INCLUDE_TIMER_SYS_DELAY \
+	INCLUDE_VXBUS_DEV_INIT \
+	INCLUDE_VXBUS_DEVICE_CONNECT \
+	DRV_TIMER_ZYNQ7K \
+	INCLUDE_DLL_ARCH \
+	INCLUDE_BLIB_ARCH \
+	INCLUDE_OBJ_LIB_ARCH
+<END>
+
+<BEGIN> WCC_xlnx_zynq7k_SOFT_EXCLUDE_COMPONENTS
+
+<END>
+
+<BEGIN> userComments
+
+<END>
+
+

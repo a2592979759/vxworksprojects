@@ -1,0 +1,10 @@
+ColorsAndFontsPreferencePage.expandedCategories=Torg.eclipse.cdt.ui.presentation\tTorg.eclipse.tcf.te.tcf.ui.console.theme\tTorg.eclipse.team.cvs.ui.fontsandcolors\tTorg.eclipse.debug.ui.presentation\tTcom.windriver.ide.target.ui.tcf.theme
+ColorsAndFontsPreferencePage.selectedElement=Forg.eclipse.cdt.ui.buildconsole.ConsoleFont
+UIActivities.com.windriver.ide.linux=true
+UIActivities.com.windriver.ide.vxworks55=false
+UIActivities.com.windriver.ide.vxworkscert=false
+UIActivities.com.windriver.ide.wrhv=false
+UIActivities.com.windriver.ide.wrlinux=false
+eclipse.preferences.version=1
+org.eclipse.cdt.ui.buildconsole.ConsoleFont=1|Courier New|11.25|0|WINDOWS|1|-15|0|0|0|400|0|0|0|0|3|2|1|49|Courier New;
+org.eclipse.cdt.ui.editors.textfont=1|Courier New|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|Courier New;

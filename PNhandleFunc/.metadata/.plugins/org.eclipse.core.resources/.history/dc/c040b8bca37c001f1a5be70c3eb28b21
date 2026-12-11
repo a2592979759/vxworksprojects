@@ -1,0 +1,194 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+unsigned short bit_init_data[1024] = {0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1};
+unsigned int  sync_bit_arr[384]   = {0x000000BB};
+void syncOrPilotConnect(unsigned int *syncOrPilotArr,unsigned short *BitArr,unsigned int BitLen,unsigned int BitStartPos);
+unsigned int bitNumberTest = 1024;
+unsigned int BitStartPos   = 882;
+void clearFunc()
+{
+	printf("clearArr\n");
+	memset(sync_bit_arr,0,384*4);
+}
+int main(void)
+{
+	printf("app start\n");
+
+	while(1)
+	{	
+		syncOrPilotConnect(sync_bit_arr,bit_init_data,bitNumberTest,BitStartPos);
+	}
+	return 0;
+}
+#define GETLENVAL(x,n)   ((x%n)?((x/32)+1):(x/32))
+/* @author  	 :lqq
+ * @time    	 :2024-9-24
+ * @function	 :pn和pilot固定数据拼接
+ * @arg			 :形参说明如下
+ * syncOrPilotArr:最终拼接完成PN or Pilot数组
+ * BitArr		 :PN or Pilot数组(0,1序列且Bit低下标 == 32bit的低位)
+ * BitLen		 :BitArr的序列长度
+ * BitStartPos	 :在pn序列中的bit起始位置(前档pn之和)
+ * @version      :V1.2
+ * @全拼接验证完成:2024-9-26 14:41:07
+ * */
+void syncOrPilotConnect(unsigned int *syncOrPilotArr,unsigned short *BitArr,unsigned int BitLen,unsigned int BitStartPos)
+{
+	unsigned int i = 0,j = 0;
+	unsigned int bitSendTotalArr[384] = {0};										
+	unsigned int syncOrPioltLen		  = 0;
+	unsigned int occupyNum_32bit      = 0;
+	unsigned int BitLenReal			  = 0;
+	unsigned int occupyOverBitNum     = BitStartPos%32; 	
+	occupyOverBitNum = 32 - occupyOverBitNum;	
+	syncOrPioltLen	= GETLENVAL((BitLen+BitStartPos),32);
+	BitLenReal 	 	= GETLENVAL(BitLen,32);
+	occupyNum_32bit = GETLENVAL(BitStartPos,32);
+	if(syncOrPioltLen > 512)																//限定拼接的最大范围
+	{
+		printf("arrary length out of range\n");
+		return ;
+	}
+	if((occupyOverBitNum % 32) != 0)
+	{
+		if(occupyOverBitNum < BitLen)
+		{
+			for(i = 0;i < occupyOverBitNum;i++)
+			{
+				bitSendTotalArr[0] += ((BitArr[i] & 0x01) << (i+32-occupyOverBitNum));		//Bit低下标 == 32bit的低位
+			}
+			for(i = occupyOverBitNum;i < BitLen;i++)
+			{
+				j = ((i - occupyOverBitNum)/32 + 1);
+				bitSendTotalArr[j] += ((BitArr[i] & 0x01) << ((i - occupyOverBitNum)%32));
+			}
+		}
+		else
+		{
+			for(i = 0;i < BitLen;i++)
+			{
+				bitSendTotalArr[0] += ((BitArr[i] & 0x01) << (i+32-occupyOverBitNum));		
+			}
+		}
+		syncOrPilotArr[occupyNum_32bit-1] = syncOrPilotArr[occupyNum_32bit-1] | bitSendTotalArr[0];
+		for(i = 0;i < BitLenReal;i++)
+		{
+			syncOrPilotArr[occupyNum_32bit+i] = syncOrPilotArr[occupyNum_32bit+i] | bitSendTotalArr[i+1];
+		}
+	}
+	else
+	{
+		for(i = 0;i < BitLen;i++)
+		{
+			j = (i/32);
+			bitSendTotalArr[j] += (BitArr[i] & 0x01) << (i%32);
+		}
+		for(i = 0;i < BitLenReal;i++)
+		{
+			syncOrPilotArr[occupyNum_32bit+i] = bitSendTotalArr[i];
+		}
+	}	
+}
+unsigned int hopFactorSwitch = 0;
+unsigned int Debug_FreqRatioSelect = 262144;
+unsigned int hopFactorTotalArr[256] = {0};
+unsigned int freqCode[160] = {1,41,81,121,161,201,241,281,321,361,401,441,481,521,561,601,641,681,721,761,801,841,881,921,961,1001,1041,1081,1121,1161,1201,1241,1281,1321,1361,1401,1441,1481,1521,1561,1601,1641,1681,1721,1761,1801,1841,1881,1921,1961,2001,2041,2081,2121,2161,2201,2241,2281,2321,2361,2401,2441,2481,2521,2561,2601,41,81,121,161,201,241,281,321,361,401,441,481,521,561,601,641,681,721,761,801,841,881,921,961,1001,1041,1081,1121,1161,1201,1241,1281,1321,1361,1401,1441,1481,1521,1561,1601,1641,1681,1721,1761,1801,1841,1881,1921,1961,2001,2041,2081,2121,2161,2201,2241,2281,2321,2361,2401,2441,2481,2521,2561,2601};
+/*跳频图案纠正因子计算*/
+unsigned int* hopFactorFunc(unsigned int *freqCode,unsigned int FreqRatioSelect,unsigned short hopFactorSwi)
+{
+	int i;
+	static unsigned int hopFactorTempArr[256] = {0};
+    if(1 == hopFactorSwi)
+    {
+    	for(i = 0;i < 105;i++)
+		{ 	
+    		if(freqCode[i] >= 1)
+    		{
+    			hopFactorTempArr[i]  =  (unsigned int)((512 / ((double)((double)(freqCode[i] - 1) / 40) + 108)) * (1  << 18)) ;	
+    		}   		
+		}
+    	for(i = 105;i < 128;i++)
+    	{
+    		hopFactorTempArr[i]  = (unsigned int)( (512 / ((double)((double)(freqCode[0] - 1) / 40) + 108)) * (1  << 18));					
+    	}
+		for(i = 128;i < 233;i++)
+		{
+    		if(freqCode[i - 128] >= 1)
+    		{
+    			hopFactorTempArr[i]  = (unsigned int)((((double)((double)(freqCode[i - 128] - 1)/40) + 108 ) / 512) * (1  << 18));
+    		}
+		}
+		for(i = 233;i < 256;i++)
+		{
+			hopFactorTempArr[i]  = (unsigned int)( (512 / ((double)((double)(freqCode[0] - 1) / 40) + 108)) * (1  << 18));				
+		}
+    }
+    else if(2 == hopFactorSwi)
+    {
+    	for(i = 0;i < 105;i++)
+		{ 	
+    		if(freqCode[i] > 1)
+    		{
+    			hopFactorTempArr[i]  = (unsigned int)((((double)(freqCode[i] - 1))/40 + 108 ) * 512 * 2) ;
+    		}
+		}
+		for(i = 105;i < 256;i++)
+		{
+			hopFactorTempArr[i]  = FreqRatioSelect;					
+		}
+    }
+    else
+    {
+    	for(i = 0;i < 256;i++)
+		{
+    		hopFactorTempArr[i]  = FreqRatioSelect;					
+		}
+    }
+	return hopFactorTempArr;
+}
+void testhopFactor()
+{
+	int i;
+	printf("hopFactorTest\r\n");
+	memcpy(hopFactorTotalArr,hopFactorFunc(freqCode,Debug_FreqRatioSelect,hopFactorSwitch),sizeof(hopFactorTotalArr));
+	for(i = 0;i < sizeof(hopFactorTotalArr)/sizeof(int);)
+	{
+		printf("%d %d %d %d",hopFactorTotalArr[i+0],hopFactorTotalArr[i+1],hopFactorTotalArr[i+2],hopFactorTotalArr[i+3]);
+		if(i % 4 == 0)
+		{
+			printf("\n");
+		}
+		i += 4; 
+	}
+}
+
+int testArr1[8] = {10,9,2,5,3,7,101,18};				//4
+/*动态规划算法实现最长递增子序列*/
+int lengthOfList(int *listArr,int ArrLength)
+{
+	int i,j;
+	int returnLength = 0;
+	if(ArrLength == 0)
+	{
+		return 0;
+	}
+	int *dp = (int*)malloc(sizeof(ArrLength));
+	if(NULL == dp)
+	{
+		perror("mem alloc failure\r\n");
+	}
+	for(i = 0;i < ArrLength;i++)
+	{
+		dp[i] = 1;
+	}
+	for(i = 1;i < ArrLength;i++)
+	{
+		for(j = 0;j < i;j++)
+		{
+			
+		}
+	}
+	
+	return returnLength;
+}

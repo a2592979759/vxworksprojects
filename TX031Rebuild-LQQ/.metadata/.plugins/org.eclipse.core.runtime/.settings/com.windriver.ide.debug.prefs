@@ -1,0 +1,5 @@
+DFEExpressionHistory=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?>\r\n<ExpressionHistory>\r\n<expression text\="g_sTest_debug_var"/>\r\n</ExpressionHistory>\r\n
+DFEFunctioExpressionList=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?>\r\n<FunctionExpressions/>\r\n
+com.windriver.ide.debug.defaultSourceLookupPath=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?>\r\n<sourceLookupDirector>\r\n<sourceContainers duplicates\="false">\r\n<container memento\="dummy" typeId\="com.windriver.ide.debug.sourceContainer.inputPath"/>\r\n</sourceContainers>\r\n</sourceLookupDirector>\r\n
+convertedLegacyDfeBreakpoints=true
+eclipse.preferences.version=1

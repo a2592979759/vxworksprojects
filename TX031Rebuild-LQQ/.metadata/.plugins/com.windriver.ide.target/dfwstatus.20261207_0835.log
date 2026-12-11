@@ -1,0 +1,6 @@
+DFW status and trace log : Mon Dec 07 08:35:30 2026
+
+08:35:30.552 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+08:35:30.599 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="substitutions">
+		<item value="400" key="table-height"/>
+		<item value="420" key="value-column-width"/>
+		<item value="600" key="table-width"/>
+		<item value="180" key="name-column-width"/>
+	</section>
+</section>

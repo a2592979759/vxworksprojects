@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="DeleteAction">
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/scopeutils.so"/>
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/patchutils.so"/>
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/stacktrace.so"/>
+		<item value="{_map_;}" key="E:/vxworksProject/TX031Rebuild-LQQ/zynqApp/ARMARCH7diab/zynqApp/Debug/zynqApp.out"/>
+		<item value="{_map_;}" key="E:/vxworksProject/TX031Rebuild-LQQ/appgpsrecv/ARMARCH7diab/appgpsrecv/Debug/appgpsrecv.out"/>
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/strtpsupportlib.so"/>
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/libscope711tcp.so"/>
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/memscope.so"/>
+		<item value="{_map_;}" key="E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis/libfp.so"/>
+	</section>
+	<section name="TargetConnectionDlg">
+		<item value="true" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.TargetServerOptionsControl.STORE_OPTION_VERBOSE_ID"/>
+		<item value="true" key="TargetConnectionTypePage.Wind River Target Server Connection.defaultInitialized"/>
+		<item value="true" key="TargetConnectionTypePage.com.windriver.ide.target.vxsim.VxSimConnectType.defaultInitialized"/>
+		<item value="true" key="TargetConnectionTypePage.com.windriver.ide.target.tsconn.vxworks.core.defaultInitialized"/>
+		<item value="true" key="TargetConnectionSummaryPage.Wind River Target Server Connection.connectOnFinish"/>
+		<item value="true" key="TargetConnectionSummaryPage.com.windriver.ide.target.vxsim.VxSimConnectType.connectOnFinish"/>
+		<item value="true" key="TargetConnectionSummaryPage.com.windriver.ide.target.tsconn.vxworks.core.connectOnFinish"/>
+		<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.TargetServerOptionsControl.STORE_OPTIONS_ID">
+			<item value="-R E:/vxworksProject/TX031Rebuild-LQQ -RW -Bt 3"/>
+		</list>
+		<section name="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage">
+			<section name="com.windriver.ide.target.ui.wizard.controls.tgtsvr.TargetServerBackendSelectionControl">
+				<item value="71" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.WdbproxyTipcConnectionTypeConfigurationPanel.portInstance"/>
+				<item value="9600" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.WdbserialBackendConfigurationPanel.selectedTTYSpeedRate.Windows NT (unknown)"/>
+				<item value="0x4444" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbproxy.port"/>
+				<item value="COM1" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.WdbserialBackendConfigurationPanel.selectedTTYDevice.Windows NT (unknown)"/>
+				<item value="70" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.WdbproxyTipcConnectionTypeConfigurationPanel.portType"/>
+				<item value="" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.WdbproxyTipcConnectionTypeConfigurationPanel.address"/>
+				<item value="wdbrpc" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.TargetServerBackendSelectionControl.selectedBackendType"/>
+				<item value="UDP" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbproxy.type"/>
+				<item value="cortexa9" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.selectedProcessor.family"/>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.selectedProcessor">
+					<item value="Zynq-7000"/>
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.portnumber">
+					<item value="2"/>
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbrpc..targetNameAddress">
+					<item value="192.168.0.50"/>
+					<item value="192.168.0.3"/>
+					<item value="192.168.0.35"/>
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.busname">
+					<item value="plb_0"/>
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.nodenumber">
+					<item value="1"/>
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbproxy.TCP.targetNameAddress">
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbproxy.UDP.targetNameAddress">
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbpipe.targetNameAddress">
+				</list>
+				<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.wdbproxy.targetNameAddress">
+				</list>
+				<section name="com.windriver.ide.target.ui.wizard.panels.wdbproxy.WdbproxyBackendConfigurationPanel$SslPathSelectionControl">
+					<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.SSL_certificate_path">
+					</list>
+				</section>
+			</section>
+			<section name="com.windriver.ide.target.ui.wizard.controls.vxworks.VxWorksKernelImageSelectionControl">
+				<item value="false" key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.KernelImageSelectionControl.filePathFromTargetButton.state"/>
+				<section name="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage">
+					<section name="com.windriver.ide.target.ui.wizard.controls.vxworks.VxWorksKernelImageSelectionControl$VxWorksKernelImageFileSelectionControl">
+						<list key="com.windriver.ide.target.ui.wizard.pages.vxworks.VxWorksWizardPage.SelectedKernelImageHistory">
+							<item value="E:\vxworksProject\TX031Rebuild-LQQ\vxWorks"/>
+							<item value="E:/vxworksProject/TX031Rebuild-LQQ/vxWorks"/>
+						</list>
+					</section>
+				</section>
+			</section>
+		</section>
+	</section>
+</section>

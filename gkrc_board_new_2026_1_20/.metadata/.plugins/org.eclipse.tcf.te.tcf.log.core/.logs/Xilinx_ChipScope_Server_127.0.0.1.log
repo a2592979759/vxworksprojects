@@ -1,0 +1,4 @@
+# 2026-01-16 15:21:29.341: Opened channel 1539062
+15:21:29.343: ---> C 1 Locator getPeers
+15:21:29.343: <--- R 1 null [{"ID":"TCP:127.0.0.1:3121","Name":"Xilinx Hardware Server","OSName":"Windows 8","UserName":"Administrator","AgentID":"6969dd00-20c9-4f94-82e8-3f820a7018d0","TransportName":"TCP","Host":"127.0.0.1","Port":"3121","ServiceManagerID":"6969dd00-20c9-4f94-82e8-3f820a7018d0-0"},{"ID":"TCP:SKY20180409NDT:3042","Name":"Xilinx ChipScope Server","Host":"127.0.0.1","Port":3042,"TransportName":"TCP"},{"Host":"127.0.0.1","Port":51054,"TransportName":"TCP","ID":"TCP:127.0.0.1:51054"}]
+# 2026-01-16 15:21:29.344: Closed channel 1539062 (error=java.lang.ClassCastException: java.lang.Integer cannot be cast to java.lang.String)

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="completion_proposal_size">
+	</section>
+	<section name="PDOMSearchPage">
+		<item value="227191" key="searchFlags"/>
+		<item value="false" key="caseSensitive"/>
+		<list key="previousPatterns">
+			<item value="cascade_ct_param"/>
+			<item value="cascade_ct_model"/>
+			<item value="speed_level_ct_param"/>
+			<item value="speed_level_ctrl_model"/>
+			<item value="g_u8MyNodeId"/>
+			<item value="my_node_id"/>
+			<item value="zzw_init"/>
+			<item value="ap_getParams"/>
+			<item value="XPAR_AXI_BRAM_CTRL_1_S_AXI_BASEADDR"/>
+			<item value="g_uwKey_flag"/>
+			<item value="MAC_Main"/>
+			<item value="intrr_type"/>
+			<item value="vGet_ps_version"/>
+			<item value="node_state"/>
+			<item value="gpioDriverInitial"/>
+			<item value="GpioInputExample"/>
+			<item value="XInterruptHandler"/>
+		</list>
+	</section>
+	<section name="org.eclipse.cdt.ui.OPEN_ACTION_SELECTION_DIALOG_SECTION">
+		<item value="398" key="DIALOG_WIDTH"/>
+		<item value="202" key="DIALOG_Y_ORIGIN"/>
+		<item value="490" key="DIALOG_HEIGHT"/>
+		<item value="769" key="DIALOG_X_ORIGIN"/>
+		<item value="1|Microsoft YaHei UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Microsoft YaHei UI" key="DIALOG_FONT_NAME"/>
+	</section>
+	<section name="org.eclipse.cdt.ui.text.hover.CMacroExpansionExploration">
+	</section>
+</section>

@@ -1,0 +1,1351 @@
+DFW status and trace log : Wed May 07 14:29:15 2025
+
+14:29:15.104 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+14:29:15.135 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+DFW status and trace log : Wed May 07 14:32:02 2025
+
+14:32:02.283 ERROR: Node 'TargetDefns' does not have a child name 'vxsim0': StdStructContainerInfoNode1::evalNodeChild
+  Protocol Component : SevError(2) : infonodehelper.hpp : 1645
+14:32:02.283 ERROR: Node 'TargetDefns' does not have a child name 'vxsim0'
+  Protocol Component : SevError(2) : infonodehelper.hpp : 1645
+14:32:02.283 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+14:32:02.455 ERROR: No TOS Plugin found
+  Tos Component : SevError(2) : toscomponent.cpp : 1459
+14:32:02.580 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.611 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.627 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.642 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.658 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.674 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.674 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.689 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.705 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.720 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.736 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.752 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.767 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.783 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.799 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.814 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.830 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.845 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.861 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.877 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.892 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.908 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.924 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.939 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.955 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.970 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:02.986 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.002 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.017 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.033 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.048 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.064 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.080 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.095 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.111 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.127 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.142 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.158 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.189 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.205 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.220 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.236 ERROR: Could not find Processor or OS
+  SevError(2) : TOSplugincommon.cpp : 2597
+14:32:03.236 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+14:32:03.236 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+14:32:03.283 ERROR: Invalid core (CPU) id
+  SevError(2) : tccoreinfo.cpp : 849
+14:32:03.377 ERROR: Unsupported function call: TargetPluginAPI::GetTraceInfo
+  SevError(2) : tccallwrappers.cpp : 4517
+14:32:03.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:03.408 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:03.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.126 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.126 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.126 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.126 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.126 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.126 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.126 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.126 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.126 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.126 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.126 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.126 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.142 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.142 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.142 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.142 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.142 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.142 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.142 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.142 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.158 WARNING: No register with name 'pc' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'pc' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'pc' exists
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'FPRegisterAccess' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'FPRegisterAccess' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'FPRegisterAccess' exists
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'GetFeatures' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'GetFeatures' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'GetFeatures' exists
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'EvalEdxFxsr' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'EvalEdxFxsr' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'EvalEdxFxsr' exists
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'EvalEcxXSaveAvx' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'EvalEcxXSaveAvx' exists: TOSComponent::PopulateRegisterData
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 WARNING: No register with name 'EvalEcxXSaveAvx' exists
+  SevWarning(1) : scregaccess.cpp : 3817
+14:32:04.158 ERROR: Internal Error: Target connected notice when not connecting
+  SevInternalError(4) : contextstatemanagerimpl.cpp : 533
+14:32:04.158 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.204 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.204 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.220 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.220 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.220 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.220 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.220 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.220 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.220 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.220 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.236 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.236 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.251 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.251 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.408 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.408 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.408 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.408 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:04.408 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:04.408 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.314 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.314 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.376 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.376 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.392 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.392 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.392 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.392 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.392 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.392 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.392 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.392 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.407 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.407 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.407 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.407 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.423 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.423 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:32:05.470 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:32:05.470 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.012 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.012 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.012 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.012 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.012 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.012 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.027 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.027 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.059 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.059 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.074 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.074 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.106 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.106 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.121 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.121 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.184 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.184 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.199 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.199 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.231 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.231 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.246 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.246 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.277 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.277 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.293 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.293 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.324 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.324 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.340 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.340 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.371 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.371 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:32.387 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:32.387 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.136 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.136 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.152 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.152 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.168 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.168 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.168 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.168 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.168 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.168 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.168 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.168 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.168 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.168 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.183 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.183 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:33:34.183 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:33:34.183 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.156 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.156 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.156 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.156 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.172 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.172 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.234 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.234 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.281 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.281 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.328 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.328 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.375 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.375 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.422 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.422 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.484 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.484 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.531 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.531 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.578 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.578 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.625 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.625 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.672 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.672 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.719 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.719 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.766 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.766 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.828 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.828 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.875 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.875 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.922 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.922 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:22.937 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:22.937 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.703 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.703 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.718 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.718 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.734 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.734 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.734 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.734 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.734 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.734 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.734 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.734 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.734 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.734 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.749 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.749 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:34:24.749 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:34:24.749 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.704 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.704 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.704 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.704 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.719 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.719 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.750 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.750 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.766 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.766 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.797 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.797 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.813 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.813 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.844 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.844 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.860 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.860 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.891 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.891 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.907 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.907 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.938 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.938 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.969 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.969 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:32.985 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:32.985 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:33.016 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:33.016 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:33.032 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:33.032 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:33.063 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:33.063 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:33.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:33.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:33.110 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:33.110 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:33.125 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:33.125 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.078 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.078 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.094 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.094 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.109 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.109 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.109 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.109 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.109 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.109 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.109 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.109 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.109 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.109 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.125 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.125 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:35.125 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:35.125 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:54.542 ERROR: Bad property: ???
+  Tos Component : SevError(2) : toscomponent.cpp : 3327
+14:36:54.683 ERROR: target server back-end disconnected
+  SevError(2) : torwtxCommon.cpp : 1302
+14:36:54.714 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:54.714 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:54.714 ERROR: Program context is undefined
+  SevError(2) : dtacell.cpp : 559
+14:36:54.714 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:54.714 ERROR: target server back-end disconnected
+  SevError(2) : torwtxCommon.cpp : 1087
+14:36:54.714 ERROR: Internal Error: Cannot retrieve connection information
+  SevError(2) : TOSplugincommon.cpp : 3778
+14:36:54.730 ERROR: Disconnect in progress
+  SevError(2) : scruncontrol.cpp : 872
+14:36:54.730 ERROR: Operation succeeded
+  SevError(2) : programcontext.cpp : 5208
+14:36:54.730 ERROR: Disconnect in progress
+  SevError(2) : scruncontrol.cpp : 872
+14:36:54.745 ERROR: Target not connected: TargetComponent::CheckInitAndConnect
+  SevError(2) : targetcomponent.cpp : 2837
+14:36:54.745 ERROR: Target not connected
+  SevError(2) : targetcomponent.cpp : 2837
+14:36:54.745 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+14:36:54.761 ERROR: Target not connected: TargetComponent::CheckInitAndConnect
+  SevError(2) : targetcomponent.cpp : 2837
+14:36:54.761 ERROR: Target not connected
+  SevError(2) : targetcomponent.cpp : 2837
+14:36:54.761 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+14:36:57.760 ERROR: Socket Error. API: recv, SessionId: 812, ReturnCode:  [SystemErrorCode=10054]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+14:36:57.760 ERROR: Socket Error. API: recv, SessionId: 812, ReturnCode:  [SystemErrorCode=10054]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+14:36:57.760 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+14:36:57.760 ERROR: target definition vxsim0 has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+14:36:57.760 Operation succeeded: ShutdownServer
+  Reason: ERRNone  Severity: ERRSuccessful14:36:57.760 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+14:36:57.760 ERROR: target definition vxsim0 has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161

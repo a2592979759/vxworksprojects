@@ -1,0 +1,17 @@
+DFW status and trace log : Fri Jun 05 09:57:05 2026
+
+09:57:05.719 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+09:57:05.751 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+DFW status and trace log : Fri Jun 05 10:16:50 2026
+
+10:16:50.858 ERROR: Socket Error. API: recv, SessionId: 1036, ReturnCode:  [SystemErrorCode=10054]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+10:16:50.858 ERROR: Socket Error. API: recv, SessionId: 1036, ReturnCode:  [SystemErrorCode=10054]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+10:16:50.858 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+10:16:50.858 Operation succeeded: ShutdownServer
+  Reason: ERRNone  Severity: ERRSuccessful10:16:50.858 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161

@@ -1,0 +1,6 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]C:\Users\Administrator\Desktop\zynqBoot\FsblProject.elf
+	C:\Users\Administrator\Desktop\zynqBoot\bootrom.elf
+}

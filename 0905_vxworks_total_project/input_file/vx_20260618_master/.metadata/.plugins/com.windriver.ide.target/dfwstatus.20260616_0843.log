@@ -1,0 +1,29 @@
+DFW status and trace log : Tue Jun 16 08:26:41 2026
+
+08:26:41.534 ERROR: no id specified
+  SevError(2) : programcontext.cpp : 5665
+08:26:41.613 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+DFW status and trace log : Tue Jun 16 08:40:16 2026
+
+08:40:16.349 ERROR: Socket Error. API: recv, SessionId: 1188, ReturnCode:  [SystemErrorCode=10053]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+08:40:16.349 ERROR: Socket Error. API: recv, SessionId: 1188, ReturnCode:  [SystemErrorCode=10053]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+08:40:16.349 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+08:40:17.365 ERROR: Socket Error. API: recv, SessionId: 1428, ReturnCode:  [SystemErrorCode=10053]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+08:40:17.365 ERROR: Socket Error. API: recv, SessionId: 1428, ReturnCode:  [SystemErrorCode=10053]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+08:40:17.365 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+08:43:12.671 ERROR: Socket Error. API: recv, SessionId: 1220, ReturnCode:  [SystemErrorCode=10054]: SocketHandler::Read
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+08:43:12.671 ERROR: Socket Error. API: recv, SessionId: 1220, ReturnCode:  [SystemErrorCode=10054]
+  Protocol Component : SevError(2) : sockethandler.cpp : 102
+08:43:12.671 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161
+08:43:12.671 Operation succeeded: ShutdownServer
+  Reason: ERRNone  Severity: ERRSuccessful08:43:12.671 ERROR: target definition defaultTarget has not been created
+  Protocol Component : SevError(2) : targetdefinitionmanager.cpp : 5161

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="com.windriver.ide.launch.ui.context.WRFlatCompositeLaunchContextSelectorMediatorPage">
+		<section name="com.windriver.ide.launch.ui.context.WRFlatCompositeLaunchContextSelectorMediatorPage$WRFlatCompositeLaunchContextSelectorControl">
+			<item value="false" key="main - appgpsrecv.out - VxWorks6x_192.168.0.50 (1).hideUnconnected"/>
+			<item value="false" key="main - zynqApp.out - VxWorks6x_192.168.0.50.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - zzw_project_test.out - multiple.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - appgpsrecv.out - multiple.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - zynqApp.out - VxWorks6x_192.168.0.50.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - zzw_project_test.out - vxsim0.hideUnconnected"/>
+			<item value="false" key="noExecPath - VxWorks6x_192.168.0.50.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - appgpsrecv.out - VxWorks6x_192.168.0.50.hideUnconnected"/>
+			<item value="false" key="main - zzw_project_test.out - vxsim0.hideUnconnected"/>
+			<item value="false" key="main - appgpsrecv.out - VxWorks6x_192.168.0.50.hideUnconnected"/>
+			<item value="false" key="noEntryPoint - appgpsrecv.out - vxsim0.hideUnconnected"/>
+		</section>
+	</section>
+	<section name="WRLaunchConfigSelectionDialog.com.windriver.ide.launch.vxworks6.tmRunTask">
+		<item value="false" key="new"/>
+		<item value="false" key="duplicate"/>
+		<item value="false" key="edit"/>
+		<item value="true" key="launch"/>
+	</section>
+	<section name="com.windriver.ide.launch.ui.context.WRCompositeContextSelectorTab">
+		<section name="com.windriver.ide.launch.ui.tabs.vxworks.kerneltask.WRVxWorksKernelTaskConfiguratorMediatorPage">
+		</section>
+		<section name="com.windriver.ide.launch.ui.tabs.vxworks.rtp.WRVxWorksRealTimeProcessConfiguratorMediatorPage">
+		</section>
+	</section>
+	<section name="WRVxWorksKernelTaskEntryPointSelectionDialog">
+	</section>
+</section>

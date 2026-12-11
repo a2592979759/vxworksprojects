@@ -1,0 +1,4 @@
+#Mon Dec 09 14:02:51 CST 2024
+__DEFAULT__=false
+org.eclipse.help.ui.localSearch.master=true
+expression=rm

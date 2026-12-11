@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="WRVxWorksKCE">
+		<item value="false" key="ComponentsPage.STORE_FILTER_UNAVAILABLE"/>
+		<list key="ComponentsPage.STORE_EXPANDED_ELEMENTS">
+			<item value="FOLDER_WINDML_GRAPHICS"/>
+			<item value="FOLDER_VFP"/>
+			<item value="FOLDER_SYM_TBL_INIT"/>
+			<item value="INCLUDE_NET_INIT"/>
+		</list>
+		<list key="ComponentsPage.STORE_COLUMN_WIDTH">
+			<item value="501"/>
+			<item value="150"/>
+			<item value="50"/>
+			<item value="100"/>
+		</list>
+	</section>
+</section>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item value="273" key="DIALOG_WIDTH"/>
+		<item value="235" key="DIALOG_Y_ORIGIN"/>
+		<item value="1111" key="DIALOG_X_ORIGIN"/>
+		<item value="400" key="DIALOG_HEIGHT"/>
+		<item value="1|Microsoft YaHei UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Microsoft YaHei UI" key="DIALOG_FONT_NAME"/>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item value="true" key="wrap"/>
+		<item value="false" key="casesensitive"/>
+		<item value="false" key="isRegEx"/>
+		<item value="false" key="incremental"/>
+		<item value="true" key="wholeword"/>
+		<item value="DATA_FRAME" key="selection"/>
+		<list key="findhistory">
+			<item value="DATA_FRAME"/>
+			<item value="mac_state_change"/>
+			<item value="9900"/>
+			<item value="node_of_delay"/>
+			<item value="9895"/>
+			<item value="err_ruwangframe_cnt2"/>
+			<item value="err_ruwangframe_cnt1"/>
+			<item value="test_Delayedjoin1"/>
+		</list>
+		<list key="replacehistory">
+		</list>
+	</section>
+</section>

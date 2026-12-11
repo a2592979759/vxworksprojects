@@ -1,0 +1,59 @@
+Checking License...OK
+Virtual  Base Address: 0x10000000
+Virtual  Top  Address: 0x50000000    Virtual  Size: 0x40000000 (1024Mb)
+Physical Base Address: 0x10000000
+Physical Top  Address: 0x30000000    Physical Size: 0x20000000 (512Mb)
+Loading...
+0x1a6168 + 0x19dc4 + 0x1902c
+Loading symbol table from host:E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/proj/simpc_diab/default/vxWorks.sym ...done
+ 
+
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+      ]]]]]]]]]]]  ]]]]     ]]]]]]]]]]       ]]              ]]]]         (R)
+ ]     ]]]]]]]]]  ]]]]]]     ]]]]]]]]       ]]               ]]]]            
+ ]]     ]]]]]]]  ]]]]]]]]     ]]]]]] ]     ]]                ]]]]            
+ ]]]     ]]]]] ]    ]]]  ]     ]]]] ]]]   ]]]]]]]]]  ]]]] ]] ]]]]  ]]   ]]]]]
+ ]]]]     ]]]  ]]    ]  ]]]     ]] ]]]]] ]]]]]]   ]] ]]]]]]] ]]]] ]]   ]]]]  
+ ]]]]]     ]  ]]]]     ]]]]]      ]]]]]]]] ]]]]   ]] ]]]]    ]]]]]]]    ]]]] 
+ ]]]]]]      ]]]]]     ]]]]]]    ]  ]]]]]  ]]]]   ]] ]]]]    ]]]]]]]]    ]]]]
+ ]]]]]]]    ]]]]]  ]    ]]]]]]  ]    ]]]   ]]]]   ]] ]]]]    ]]]] ]]]]    ]]]]
+ ]]]]]]]]  ]]]]]  ]]]    ]]]]]]]      ]     ]]]]]]]  ]]]]    ]]]]  ]]]] ]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]       Development System
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]       VxWorks 6.9
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]       KERNEL: WIND version 2.13
+ ]]]]]]]]]]]]]]]]]]]]]]]]]       Copyright Wind River Systems, Inc., 1984-2018
+
+ CPU: Windows 6.2.  Processor #0.
+ Memory Size: 0x1ff00000 (511Mb).  BSP version 6.9/0.
+ Created: Oct 13 2018 13:52:39
+ ED&R Policy Mode: Deployed
+ WDB Comm Type: WDB_COMM_PIPE
+ WDB: Ready.
+
+-> 
+-> 
+-> 
+-> i
+
+  NAME         ENTRY       TID    PRI   STATUS      PC       SP     ERRNO  DELAY
+----------  ------------ -------- --- ---------- -------- -------- ------- -----
+tJobTask    100a9350     122124c0   0 PEND       1015e8bb 1425ff30       0     0
+tExcTask    100a8390     101e73a0   0 PEND       1015e8bb 101e7290       0     0
+tLogTask    logTask      12216200   0 PEND       1015c5fb 1429fec0       0     0
+tShell0     shellTask    1235f838   1 READY      10168180 1457fc50       0     0
+tWdbTask    10153e10     12290600   3 PEND       1015e8bb 1452fee0       0     0
+ipcom_tick> 10064cf0     1223d110  20 PEND       1015e8bb 143dff10       0     0
+tVxdbgTask  100547b0     1448f518  25 PEND       1015e8bb 144efee0       0     0
+tAioIoTask> aioIoTask    1221e340  50 PEND       1015f156 1431ff20       0     0
+tAioIoTask> aioIoTask    1221e6f8  50 PEND       1015f156 1435ff20       0     0
+tNet0       ipcomNetTask 12239040  50 PEND       1015e8bb 1439ff10       0     0
+ipcom_sysl> 10059030     122503a0  50 PEND       1015f156 1441fe50       0     0
+tNetConf    10090e40     1225f5f8  50 PEND       1015e8bb 144afd60       0     0
+tAioWait    aioWaitTask  1221de88  51 PEND       1015e8bb 142dfeb0       0     0
+ipcom_egd   100620d0     12253af8 255 DELAY      10165e77 1445fea0       0    44
+value = 0 = 0x0
+-> 

@@ -1,0 +1,77 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+unsigned short bit_init_data[1024] = {0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1};
+unsigned int  sync_bit_arr[384]   = {0x00000AAA};
+void syncOrPilotConnect(unsigned int *syncOrPilotArr,unsigned short *BitArr,unsigned int BitLen,unsigned int BitStartPos);
+int main(void)
+{
+	printf("app start\n");
+	syncOrPilotConnect(sync_bit_arr,bit_init_data,1024,876);//似乎不对（先想数据）
+	while(1)
+	{
+		;
+	}
+	return 0;
+}
+/* @author  	 :lqq
+ * @time    	 :2024-9-25
+ * @function	 :pn和pilot固定数据拼接
+ * @arg			 :形参说明如下
+ * syncOrPilotArr:最终拼接完成PN or Pilot数组
+ * BitArr		 :PN or Pilot数组(0,1序列且Bit低下标 == 32bit的低位)
+ * BitLen		 :BitArr的序列长度
+ * BitStartPos	 :在pn序列中的bit起始位置(前档pn之和)
+ * @version      :V1.1
+ * */
+void syncOrPilotConnect(unsigned int *syncOrPilotArr,unsigned short *BitArr,unsigned int BitLen,unsigned int BitStartPos)
+{
+	unsigned int i = 0,j = 0;
+	unsigned int bitSendTotalArr[384] = {0};										//定义最大长度以及初始化
+	unsigned int syncOrPioltLen		  = ((BitLen+BitStartPos)/32) + 1;
+	unsigned int occupyNum_32bit      = BitStartPos/32 + 1;
+	unsigned int occupyOverBitNum     = BitStartPos%32; 							//此处是占用12，应该是32-12
+	if(syncOrPioltLen > 384)														//暂时限定拼接的最大范围为384
+	{
+		printf("arrary length out of range\n");
+		return ;
+	}
+	if(occupyOverBitNum != 0)
+	{
+		for(i = 0;i < occupyOverBitNum;i++)
+		{
+			bitSendTotalArr[0] += ((BitArr[i] & 0x01) << (i+32-occupyOverBitNum));		//Bit低下标 == 32bit的低位
+		}
+		for(i = occupyOverBitNum;i < BitLen;i++)
+		{
+			j = ((i - occupyOverBitNum)/32 + 1);
+			bitSendTotalArr[j] += ((BitArr[i] & 0x01) << ((i - occupyOverBitNum)%32));
+		}
+		syncOrPilotArr[occupyNum_32bit-1] = syncOrPilotArr[occupyNum_32bit-1] | bitSendTotalArr[0];
+		for(i = 1;i < syncOrPioltLen;i++)
+		{
+			syncOrPilotArr[occupyNum_32bit+i-1] = bitSendTotalArr[i];
+		}
+	}
+	else
+	{
+		for(i = 0;i < BitLen;i++)
+		{
+			j = (i/32);
+			bitSendTotalArr[j] += (BitArr[i] & 0x01) << (i%32);
+		}
+		for(i = 0;i < syncOrPioltLen;i++)
+		{
+			syncOrPilotArr[occupyNum_32bit+i-1] = bitSendTotalArr[i];
+		}
+	}	
+}
+
+unsigned int bitNumberTest = 1024;
+unsigned int BitStartPos   = 882;
+void testfunction()
+{
+	printf("teststart\n");
+	memset(sync_bit_arr,0,384*4);
+	syncOrPilotConnect(sync_bit_arr,bit_init_data,bitNumberTest,BitStartPos);
+}

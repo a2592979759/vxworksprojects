@@ -1,0 +1,104 @@
+Checking License...OK
+Virtual  Base Address: 0x10000000
+Virtual  Top  Address: 0x50000000    Virtual  Size: 0x40000000 (1024Mb)
+Physical Base Address: 0x10000000
+Physical Top  Address: 0x30000000    Physical Size: 0x20000000 (512Mb)
+Loading...
+0x1a6168 + 0x19dc4 + 0x1902c
+Loading symbol table from host:E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/proj/simpc_diab/default/vxWorks.sym ...done
+ 
+
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+      ]]]]]]]]]]]  ]]]]     ]]]]]]]]]]       ]]              ]]]]         (R)
+ ]     ]]]]]]]]]  ]]]]]]     ]]]]]]]]       ]]               ]]]]            
+ ]]     ]]]]]]]  ]]]]]]]]     ]]]]]] ]     ]]                ]]]]            
+ ]]]     ]]]]] ]    ]]]  ]     ]]]] ]]]   ]]]]]]]]]  ]]]] ]] ]]]]  ]]   ]]]]]
+ ]]]]     ]]]  ]]    ]  ]]]     ]] ]]]]] ]]]]]]   ]] ]]]]]]] ]]]] ]]   ]]]]  
+ ]]]]]     ]  ]]]]     ]]]]]      ]]]]]]]] ]]]]   ]] ]]]]    ]]]]]]]    ]]]] 
+ ]]]]]]      ]]]]]     ]]]]]]    ]  ]]]]]  ]]]]   ]] ]]]]    ]]]]]]]]    ]]]]
+ ]]]]]]]    ]]]]]  ]    ]]]]]]  ]    ]]]   ]]]]   ]] ]]]]    ]]]] ]]]]    ]]]]
+ ]]]]]]]]  ]]]]]  ]]]    ]]]]]]]      ]     ]]]]]]]  ]]]]    ]]]]  ]]]] ]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]       Development System
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]]       VxWorks 6.9
+ ]]]]]]]]]]]]]]]]]]]]]]]]]]       KERNEL: WIND version 2.13
+ ]]]]]]]]]]]]]]]]]]]]]]]]]       Copyright Wind River Systems, Inc., 1984-2018
+
+ CPU: Windows 6.2.  Processor #0.
+ Memory Size: 0x1ff00000 (511Mb).  BSP version 6.9/0.
+ Created: Oct 13 2018 13:52:39
+ ED&R Policy Mode: Deployed
+ WDB Comm Type: WDB_COMM_PIPE
+ WDB: Ready.
+
+-> app start
+11
+
+-> 
+-> vTestAssert
+value = 0 = 0x0
+-> vTestTaskToSendData
+20
+value = 3 = 0x3
+-> 
+-> 22
+11
+
+-> IS_EXTI_MODE(1)
+C interp: unknown symbol name 'IS_EXTI_MODE'.
+-> 22
+11
+22
+11
+22
+11
+22
+11
+
+-> 
+-> 
+-> 
+-> vTestExtiModeAssert
+vTestExtiModeAssert
+value = 20 = 0x14
+-> 22
+11
+22
+11
+
+-> 
+-> 
+-> 
+-> vTestExtiModeAssert
+vTestExtiModeAssert
+value = 20 = 0x14
+-> 22
+11
+22
+11
+22
+11
+
+-> 
+-> 
+-> 22
+11
+22
+11
+22
+11
+22
+11
+
+-> 
+-> 
+-> 
+-> 22
+11
+vTestExtiModeAssert
+vTestExtiModeAssert
+value = 20 = 0x14
+-> 

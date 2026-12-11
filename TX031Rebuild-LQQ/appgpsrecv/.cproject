@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?>
+
+<cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="org.eclipse.cdt.core.default.config.103507591">
+			<storageModule buildSystemId="org.eclipse.cdt.core.defaultConfigDataProvider" id="org.eclipse.cdt.core.default.config.103507591" moduleId="org.eclipse.cdt.core.settings" name="Configuration">
+				<externalSettings/>
+				<extensions>
+					<extension id="com.windriver.ide.core.WRScannerInfoProvider" point="org.eclipse.cdt.core.ScannerInfoProvider"/>
+					<extension id="com.windriver.ide.core.WRElfParserVxWorks" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GNU_ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration"/>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="org.eclipse.cdt.internal.ui.text.commentOwnerProjectMappings"/>
+	<storageModule moduleId="userdefinedContainer">
+		<includePath path="mac"/>
+		<includePath path="ap"/>
+		<includePath path="src"/>
+		<indexAllFiles value="false"/>
+		<initialized value="true"/>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.pathentry">
+		<pathentry excluding="mac|sp|src|ap" kind="src" path=""/>
+		<pathentry kind="src" path="ap"/>
+		<pathentry kind="src" path="mac"/>
+		<pathentry kind="src" path="src"/>
+		<pathentry include="D:/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h" kind="inc" path="" system="true"/>
+		<pathentry include="D:/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/h/wrn/coreip" kind="inc" path="" system="true"/>
+		<pathentry include="E:/eye_project/7.test_vx_intr/ps_vx/appgpsrecv/mac" kind="inc" path="" system="true"/>
+		<pathentry include="E:/eye_project/7.test_vx_intr/ps_vx/appgpsrecv" kind="inc" path="" system="true"/>
+		<pathentry include="E:/eye_project/7.test_vx_intr/ps_vx/appgpsrecv/ap" kind="inc" path="" system="true"/>
+		<pathentry include="E:/eye_project/7.test_vx_intr/ps_vx/appgpsrecv/src" kind="inc" path="" system="true"/>
+		<pathentry include="D:/WindRiver3.3/WindRiver3.3/diab/5.9.1.0/include/cpp/std" kind="inc" path="" system="true"/>
+		<pathentry include="D:/WindRiver3.3/WindRiver3.3/diab/5.9.1.0/include/cpp" kind="inc" path="" system="true"/>
+		<pathentry include="D:/WindRiver3.3/WindRiver3.3/diab/5.9.1.0/include/diab" kind="inc" path="" system="true"/>
+		<pathentry kind="mac" name="ARMEL" path="" value="1"/>
+		<pathentry kind="mac" name="ARM_USE_VFP" path="" value="1"/>
+		<pathentry kind="mac" name="CPU" path="" value="_VX_ARMARCH7"/>
+		<pathentry kind="mac" name="IP_PORT_VXWORKS" path="" value="69"/>
+		<pathentry kind="mac" name="TOOL" path="" value="diab"/>
+		<pathentry kind="mac" name="TOOL_FAMILY" path="" value="diab"/>
+		<pathentry kind="mac" name="_DIAB_TOOL" path="" value="1"/>
+		<pathentry kind="mac" name="_SUPPORTS_BUILTIN_EXPECT" path="" value="1"/>
+		<pathentry kind="mac" name="_VSB_CONFIG_FILE" path="" value="&quot;D:\WindRiver3.3\WindRiver3.3\vxworks-6.9/target/lib/h/config/vsbConfig.h&quot;"/>
+		<pathentry kind="mac" name="_WRS_KERNEL" path="" value="1"/>
+		<pathentry kind="mac" name="__ARMVER__" path="" value="7"/>
+		<pathentry kind="mac" name="__ARRAY_OPERATORS" path="" value="1"/>
+		<pathentry kind="mac" name="__BASE_FILE__" path="" value=""/>
+		<pathentry kind="mac" name="__CONFIGURE_EMBEDDED" path="" value="0"/>
+		<pathentry kind="mac" name="__CONFIGURE_EXCEPTIONS" path="" value="1"/>
+		<pathentry kind="mac" name="__COUNTER__" path="" value=""/>
+		<pathentry kind="mac" name="__DCC__" path="" value="1"/>
+		<pathentry kind="mac" name="__DONT_INIT_IOSTREAMS" path="" value="1"/>
+		<pathentry kind="mac" name="__EABI__" path="" value="1"/>
+		<pathentry kind="mac" name="__EDG_IA64_ABI" path="" value="1"/>
+		<pathentry kind="mac" name="__EDG_IA64_ABI_USE_INT_STATIC_INIT_GUARD" path="" value="0"/>
+		<pathentry kind="mac" name="__EDG_IA64_ABI_VARIANT_CTORS_AND_DTORS_RETURN_THIS" path="" value="0"/>
+		<pathentry kind="mac" name="__EDG_PTRDIFF_TYPE__" path="" value="int"/>
+		<pathentry kind="mac" name="__EDG_RUNTIME_USES_NAMESPACES" path="" value="1"/>
+		<pathentry kind="mac" name="__EDG_SIZE_TYPE__" path="" value="unsigned int"/>
+		<pathentry kind="mac" name="__EDG_TYPE_TRAITS_ENABLED" path="" value="1"/>
+		<pathentry kind="mac" name="__EDG_VERSION__" path="" value="401"/>
+		<pathentry kind="mac" name="__EDG__" path="" value="1"/>
+		<pathentry kind="mac" name="__ETOA_NAMESPACES__" path="" value="1"/>
+		<pathentry kind="mac" name="__ETOA__" path="" value="1"/>
+		<pathentry kind="mac" name="__EXCEPTIONS" path="" value="1"/>
+		<pathentry kind="mac" name="__HAS__THREAD__" path="" value="1"/>
+		<pathentry kind="mac" name="__LITTLE_ENDIAN__" path="" value="1"/>
+		<pathentry kind="mac" name="__PLACEMENT_DELETE" path="" value="1"/>
+		<pathentry kind="mac" name="__RTTI" path="" value="1"/>
+		<pathentry kind="mac" name="__SIGNED_CHARS__" path="" value="1"/>
+		<pathentry kind="mac" name="__STDC__" path="" value="1"/>
+		<pathentry kind="mac" name="__TIMESTAMP__" path="" value=""/>
+		<pathentry kind="mac" name="__UNWIND_API_HIDE" path="" value="1"/>
+		<pathentry kind="mac" name="__VERSION_NUMBER__" path="" value="5910"/>
+		<pathentry kind="mac" name="__VERSION__" path="" value="&quot;5.9.1.0-0_b_4_tcdiab-12383&quot;"/>
+		<pathentry kind="mac" name="__VFP__" path="" value="1"/>
+		<pathentry kind="mac" name="__VXWORKS__" path="" value="1"/>
+		<pathentry kind="mac" name="__arm" path="" value="1"/>
+		<pathentry kind="mac" name="__bool" path="" value="1"/>
+		<pathentry kind="mac" name="__cplusplus" path="" value="1"/>
+		<pathentry kind="mac" name="__hardfp" path="" value="1"/>
+		<pathentry kind="mac" name="__vxworks" path="" value="1"/>
+		<pathentry kind="mac" name="__wchar_t" path="" value="1"/>
+		<pathentry kind="out" path=""/>
+		<pathentry kind="con" path="com.windriver.ide.core.WR_CONTAINER"/>
+		<pathentry kind="con" path="com.windriver.ide.core.build.model.WR_USERDEFINED_CONTAINER"/>
+	</storageModule>
+</cproject>

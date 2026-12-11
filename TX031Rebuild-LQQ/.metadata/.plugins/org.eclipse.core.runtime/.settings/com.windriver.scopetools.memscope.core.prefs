@@ -1,0 +1,7 @@
+VxWorks6x_192.168.0.50@WIN-20240806WYT\:DownloadableModuleLocations=E\:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib/arm/ARMARCH7/common/dkm/analysis
+VxWorks6x_192.168.0.50@WIN-20240806WYT\:VxWorksAggregateAllocFreeColumns=Alloc Timestamp,Start Address,Free Timestamp,Free Task,Free Call Stack,Allocation Size
+VxWorks6x_192.168.0.50@WIN-20240806WYT\:VxWorksAggregateColumns=Task,Process,Alloc Call Stack,Alloc \#,Free \#,Current \#,Max Bytes,Current Bytes
+VxWorks6x_192.168.0.50@WIN-20240806WYT\:VxWorksFragAllocFreeColumns=Alloc Timestamp,Start Address,Task,Partition,Alloc Call Stack,Allocation Size
+VxWorks6x_192.168.0.50@WIN-20240806WYT\:VxWorksTimeAllocFreeColumns=Timestamp,Start Address,Task,Process,Alloc Call Stack,Bytes
+VxWorks6x_192.168.0.50@WIN-20240806WYT\:VxWorksTreeAllocFreeColumns=Alloc Timestamp,Start Address,Free Timestamp,Free Task,Free Call Stack,Allocation Size
+eclipse.preferences.version=1

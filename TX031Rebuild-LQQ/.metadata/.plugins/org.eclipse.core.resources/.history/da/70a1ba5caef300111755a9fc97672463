@@ -1,0 +1,258 @@
+/*
+Copyright(c) 2026 GKRG. All rights reserved.
+fileName: zynq_main.c
+Author: LQQ
+version: V1.1.0
+function: Integration entry - wire porting, files, board APIs, run the server.
+*/
+/*
+Notes:
+1. Two consumers share one init sequence:
+   - PC demo: main() parses -p/-w/-h and runs (compiled out on VxWorks).
+   - Board:   zynq_web_start() + zynq_web_run() called from a taskSpawn task.
+2. API callbacks only read req and fill resp; no socket, no manual free.
+3. On VxWorks the user's existing main() must remain the only main symbol,
+   so this file emits main() only when NOT building for VxWorks.
+4. Board state fields are filled by zynq_board_fill_status/fill_sample; this
+   file only adds server counters, so adding UI state does not touch it.
+*/
+/*
+Changelog:
+1. V1.0.0 initial release - three default APIs and static file root.
+2. V1.0.1 split init into zynq_web_start(); add zynq_web_run/zynq_web_stop
+   for task integration; main() compiled only on non-VxWorks builds.
+3. V1.1.0 thin handlers call board fill functions; route table driven.
+*/
+
+#include "zynq_main.h"
+#include "porting.h"
+#include "zynq_web_server.h"
+#include "zynq_web_files.h"
+#include "zynq_board_port.h"
+
+#define MAIN_DEFAULT_PORT    80u
+#define MAIN_DEFAULT_ROOT    "web"
+#define MAIN_DEFAULT_PC_PORT 8080u
+
+/* One registered route: literal path plus its handler. */
+typedef struct
+{
+    const char *pc_path;
+    zynq_web_api_callback_t pf_handler;
+} sMain_api_t;
+
+/* Forward declarations: API handlers, registration, entry points. */
+static int  prv_api_status(const cJSON *pst_req, cJSON *pst_resp);
+static int  prv_api_data(const cJSON *pst_req, cJSON *pst_resp);
+static int  prv_api_cmd(const cJSON *pst_req, cJSON *pst_resp);
+static int  prv_register_default_apis(void);
+#ifndef __vxworks
+static void prv_usage(const char *pc_prog);
+int  main(int argc, char **argv);
+#endif
+int  zynq_web_start(u16 usPort, const char *pc_web_root);
+void zynq_web_run(void);
+void zynq_web_stop(void);
+
+/* /api/status - board fields plus server-side counters. */
+static int prv_api_status(const cJSON *pst_req, cJSON *pst_resp)
+{
+    unsigned int uw_clients = 0u;
+    unsigned int uw_req_total = 0u;
+
+    (void)pst_req;
+    zynq_board_fill_status(pst_resp);
+    zynq_web_server_get_stats(&uw_clients, &uw_req_total);
+
+    cJSON_AddBoolToObject(pst_resp, "online", 1);
+    cJSON_AddNumberToObject(pst_resp, "clients", (double)uw_clients);
+    cJSON_AddNumberToObject(pst_resp, "req_total", (double)uw_req_total);
+    return 0;
+}
+
+/* /api/data - one multi-series sample for the live curves. */
+static int prv_api_data(const cJSON *pst_req, cJSON *pst_resp)
+{
+    (void)pst_req;
+    zynq_board_fill_sample(pst_resp);
+    return 0;
+}
+
+/* /api/cmd - execute start/stop/echo. */
+static int prv_api_cmd(const cJSON *pst_req, cJSON *pst_resp)
+{
+    const cJSON *pst_cmd;
+    const cJSON *pst_arg;
+    const char  *pc_cmd;
+    const char  *pc_arg;
+    char         ac_msg[128];
+    int          s32_ret;
+
+    if (NULL == pst_req)
+    {
+        cJSON_AddBoolToObject(pst_resp, "ok", 0);
+        cJSON_ReplaceItemInObject(pst_resp, "code", cJSON_CreateNumber(1002));
+        cJSON_AddStringToObject(pst_resp, "msg", "missing body");
+        return 0;
+    }
+
+    pst_cmd = cJSON_GetObjectItemCaseSensitive(pst_req, "cmd");
+    pst_arg = cJSON_GetObjectItemCaseSensitive(pst_req, "arg");
+    pc_cmd = (NULL != pst_cmd && NULL != pst_cmd->valuestring) ? pst_cmd->valuestring : "";
+    pc_arg = (NULL != pst_arg && NULL != pst_arg->valuestring) ? pst_arg->valuestring : "";
+
+    if ('\0' == pc_cmd[0])
+    {
+        cJSON_ReplaceItemInObject(pst_resp, "code", cJSON_CreateNumber(1002));
+        cJSON_AddStringToObject(pst_resp, "msg", "cmd required");
+        return 0;
+    }
+
+    ac_msg[0] = '\0';
+    s32_ret = zynq_board_exec_cmd(pc_cmd, pc_arg, ac_msg, (u32)sizeof(ac_msg));
+    if (0 != s32_ret)
+    {
+        cJSON_ReplaceItemInObject(pst_resp, "code", cJSON_CreateNumber(s32_ret));
+        cJSON_ReplaceItemInObject(pst_resp, "ok", cJSON_CreateBool(0));
+        cJSON_AddStringToObject(pst_resp, "msg", ac_msg[0] ? ac_msg : "unknown cmd");
+        return 0;
+    }
+
+    cJSON_AddStringToObject(pst_resp, "msg", ac_msg);
+    return 0;
+}
+
+/* Route table: add one row to expose a new endpoint. */
+static const sMain_api_t gsc_ast_api_table[] =
+{
+    { "/api/status", prv_api_status },
+    { "/api/data",   prv_api_data   },
+    { "/api/cmd",    prv_api_cmd    }
+};
+
+#define MAIN_API_COUNT  (sizeof(gsc_ast_api_table) / sizeof(gsc_ast_api_table[0]))
+
+/* Register every route in the table. */
+static int prv_register_default_apis(void)
+{
+    unsigned int uw_idx;
+
+    for (uw_idx = 0u; uw_idx < MAIN_API_COUNT; uw_idx++)
+    {
+        if (0 != zynq_web_server_register_api(gsc_ast_api_table[uw_idx].pc_path,
+                                              gsc_ast_api_table[uw_idx].pf_handler))
+        {
+            return -1;
+        }
+    }
+    return 0;
+}
+
+/* One-time bring-up shared by PC demo and board integration.
+   Initializes platform, board stub, web file cache and the server, then
+   registers the default APIs. Does NOT enter the serve loop. */
+int zynq_web_start(u16 usPort, const char *pc_web_root)
+{
+    if (0 != zynq_port_init())
+    {
+        ZY_LOG_E("port init failed");
+        return -1;
+    }
+    zynq_port_ignore_sigpipe();
+    zynq_board_init();
+
+    if (0 != zynq_web_files_init(pc_web_root))
+    {
+        ZY_LOG_W("web files preload failed, API-only mode (static returns 404)");
+    }
+
+    if (0 != zynq_web_server_init(usPort))
+    {
+        ZY_LOG_E("server init failed");
+        zynq_port_deinit();
+        return -1;
+    }
+
+    if (0 != prv_register_default_apis())
+    {
+        ZY_LOG_E("api registration failed");
+        zynq_web_server_deinit();
+        zynq_port_deinit();
+        return -1;
+    }
+
+    ZY_LOG_I("zynq web ready (port %u, root %s)", (unsigned int)usPort,
+             (NULL != pc_web_root) ? pc_web_root : "(null)");
+    return 0;
+}
+
+/* Blocking serve loop plus orderly teardown. Call from a dedicated task
+   (taskSpawn). Returns only after zynq_web_stop() or a fatal select error. */
+void zynq_web_run(void)
+{
+    zynq_web_server_run();
+    zynq_web_server_deinit();
+    zynq_web_files_deinit();
+    zynq_port_deinit();
+    ZY_LOG_I("zynq web stopped");
+}
+
+/* Ask the serve loop to exit on its next iteration. */
+void zynq_web_stop(void)
+{
+    zynq_web_server_stop();
+}
+
+#ifndef __vxworks
+
+/* Print command-line usage. */
+static void prv_usage(const char *pc_prog)
+{
+    printf("Usage: %s [-p port] [-w web_root]\n", pc_prog);
+    printf("  -p port     listen port (default %u)\n", (unsigned int)MAIN_DEFAULT_PC_PORT);
+    printf("  -w root     web file root (default \"%s\")\n", MAIN_DEFAULT_ROOT);
+}
+
+/* PC demo entry: parse args, start, then serve until stopped. */
+int main(int argc, char **argv)
+{
+    u16         us_port = (u16)MAIN_DEFAULT_PORT;
+    const char *pc_root = MAIN_DEFAULT_ROOT;
+    int         s32_idx;
+
+#ifndef _WIN32
+    us_port = (u16)MAIN_DEFAULT_PC_PORT;
+#endif
+
+    for (s32_idx = 1; s32_idx < argc; s32_idx++)
+    {
+        if (0 == strcmp(argv[s32_idx], "-p"))
+        {
+            if ((s32_idx + 1) < argc)
+            {
+                us_port = (u16)atoi(argv[++s32_idx]);
+            }
+        }
+        else if (0 == strcmp(argv[s32_idx], "-w"))
+        {
+            if ((s32_idx + 1) < argc)
+            {
+                pc_root = argv[++s32_idx];
+            }
+        }
+        else if (0 == strcmp(argv[s32_idx], "-h"))
+        {
+            prv_usage(argv[0]);
+            return 0;
+        }
+    }
+
+    if (0 != zynq_web_start(us_port, pc_root))
+    {
+        return 1;
+    }
+    zynq_web_run();
+    return 0;
+}
+
+#endif /* !__vxworks */

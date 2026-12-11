@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<cHelpSettings>
+<project name="zynqApp">
+<provider id="org.eclipse.cdt.ui.provider1"/>
+<provider id="com.windriver.ide.apidoc.cHelpProvider">
+<book enabled="true" title="wr_wireless_security 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_wireless_ethernet_drivers 3.3 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_web_services 1.8 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_vxworks_platforms 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_vx_simulator 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_usb 3.0 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_tipc 1.7.7 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_ssl 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_ssh 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_snmp 10.5 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_radius_diameter 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_ppp 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_opc 3.2 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_net_stack 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_mobile_ip 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_mipc 2.2 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_media_lib 5.3 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_macsec 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_learning_bridge 1.5 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_l2tp 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_ipsec_ike 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_firewall 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_eap 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_dcom 2.3 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_cryptography_libraries 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_cli_web_mibway 4.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="wr_can 1.5 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="vxworks 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="standard_ccplus_libraries 6.9 (Wind River Systems, Inc.)"/>
+<book enabled="true" title="VxWorks BSP References 6.9 (Wind River Systems, Inc.)"/>
+</provider>
+</project>
+</cHelpSettings>

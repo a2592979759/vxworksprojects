@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SAIspCalculatorDialog">
+	</section>
+	<section name="SYIspCalculatorDialog">
+	</section>
+	<section name="SAProperties">
+	</section>
+	<section name="class com.windriver.ide.ui.staticanalysis.ispwizard.WRStoreGeneratedIncludesPage">
+	</section>
+	<section name="unchecked-vars">
+	</section>
+</section>

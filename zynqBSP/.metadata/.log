@@ -1,0 +1,221 @@
+!SESSION 2025-06-16 16:18:36.389 -----------------------------------------------
+eclipse.buildId=M20130131-0800/WB20180921-0527
+java.version=1.6.0_21
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=zh_CN
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:19:25.378
+!MESSAGE The capability VxWorks Cert Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:19:25.378
+!MESSAGE The capability Wind River Hypervisor Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:19:25.393
+!MESSAGE The capability VxWorks 5.5.x Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:19:25.409
+!MESSAGE The capability Wind River Linux Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.core 1 0 2025-06-16 16:19:28.986
+!MESSAGE Workbench license obtained in 0.02s, no vendor information.
+
+!ENTRY com.windriver.ide 1 0 2025-06-16 16:19:29.205
+!MESSAGE Workbench start-up time: 7.78s, Main window shown after: 6.94s.
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:19:44.483
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\dfw\\x86-win32\bin\dfwserver.exe  -protocol mi -io sockets -useregistry -session dfw-wb336-Administrator-0 -registryhost 127.0.0.1
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:19:45.451
+!MESSAGE Connected to Wind River debug server backend at 127.0.0.1, 127.0.0.1:57595, PID=10416, Session="dfw-wb336-Administrator-0"
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:19:45.498
+!MESSAGE Wind River Debug Server API Version '2.17.0' (build name 'DFW_BUILD_3_3_6_7 - 10/06/2016 09:57:12')
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-06-16 16:21:02.589
+!MESSAGE Indexed 'vxWorksPro' (18 sources, 483 headers) in 7.47 sec: 29,933 declarations; 57,520 references; 21 unresolved inclusions; 9 syntax errors; 104 unresolved names (0.12%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-06-16 16:21:13.243
+!MESSAGE Indexed 'bootrom' (17 sources, 403 headers) in 2.83 sec: 19,974 declarations; 21,974 references; 18 unresolved inclusions; 9 syntax errors; 97 unresolved names (0.23%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-06-16 16:22:39.332
+!MESSAGE Indexed 'vxWorksPro' (7 sources, 497 headers) in 4.11 sec: 30,106 declarations; 56,677 references; 11 unresolved inclusions; 0 syntax errors; 2 unresolved names (0.00%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-06-16 16:24:02.921
+!MESSAGE Indexed 'bootrom' (18 sources, 403 headers) in 2.81 sec: 19,986 declarations; 22,064 references; 18 unresolved inclusions; 9 syntax errors; 97 unresolved names (0.23%)
+
+!ENTRY org.eclipse.core.resources 2 2 2025-06-16 16:26:10.438
+!MESSAGE Save operation warnings.
+!SUBENTRY 1 org.eclipse.core.resources 2 234 2025-06-16 16:26:10.438
+!MESSAGE The project description file (.project) for 'bootrom' was missing.  This file contains important information about the project.  A new project description file has been created, but some information about the project may have been lost.
+!SUBENTRY 1 org.eclipse.core.resources 2 234 2025-06-16 16:26:10.438
+!MESSAGE The project description file (.project) for 'vxWorksPro' was missing.  This file contains important information about the project.  A new project description file has been created, but some information about the project may have been lost.
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:28:35.404
+!MESSAGE TM shutdown completed.
+!SESSION 2025-06-16 16:31:02.916 -----------------------------------------------
+eclipse.buildId=M20130131-0800/WB20180921-0527
+java.version=1.6.0_21
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=zh_CN
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:31:09.711
+!MESSAGE The capability VxWorks Cert Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:31:09.743
+!MESSAGE The capability Wind River Hypervisor Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:31:09.743
+!MESSAGE The capability VxWorks 5.5.x Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-06-16 16:31:09.743
+!MESSAGE The capability Wind River Linux Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.core 1 0 2025-06-16 16:31:11.961
+!MESSAGE Workbench license obtained in 0.03s, no vendor information.
+
+!ENTRY com.windriver.ide 1 0 2025-06-16 16:31:12.633
+!MESSAGE Workbench start-up time: 7.42s, Main window shown after: 6.50s.
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:31:13.164
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\dfw\\x86-win32\bin\dfwserver.exe  -protocol mi -io sockets -useregistry -session dfw-wb336-Administrator-0 -registryhost 127.0.0.1
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:31:14.585
+!MESSAGE Connected to Wind River debug server backend at 127.0.0.1, 127.0.0.1:58322, PID=11064, Session="dfw-wb336-Administrator-0"
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:31:14.616
+!MESSAGE Wind River Debug Server API Version '2.17.0' (build name 'DFW_BUILD_3_3_6_7 - 10/06/2016 09:57:12')
+
+!ENTRY org.eclipse.osgi 2 0 2025-06-16 16:31:23.427
+!MESSAGE While loading class "org.eclipse.dltk.internal.core.search.ProjectIndexerManager", thread "Thread[Worker-12,5,main]" timed out waiting (5046ms) for thread "Thread[main,6,main]" to finish starting bundle "org.eclipse.dltk.core_4.0.0.201206120848 [435]". To avoid deadlock, thread "Thread[Worker-12,5,main]" is proceeding but "org.eclipse.dltk.internal.core.search.ProjectIndexerManager" may not be fully initialized.
+!STACK 0
+org.osgi.framework.BundleException: State change in progress for bundle "reference:file:../../../pdt/eclipse/plugins/org.eclipse.dltk.core_4.0.0.201206120848.jar" by thread "main".
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.beginStateChange(AbstractBundle.java:1088)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.start(AbstractBundle.java:298)
+	at org.eclipse.osgi.framework.util.SecureAction.start(SecureAction.java:440)
+	at org.eclipse.osgi.internal.loader.BundleLoader.setLazyTrigger(BundleLoader.java:263)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseLazyStarter.postFindLocalClass(EclipseLazyStarter.java:107)
+	at org.eclipse.osgi.baseadaptor.loader.ClasspathManager.findLocalClass(ClasspathManager.java:469)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.findLocalClass(DefaultClassLoader.java:216)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findLocalClass(BundleLoader.java:395)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClassInternal(BundleLoader.java:464)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:421)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:412)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.loadClass(DefaultClassLoader.java:107)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:248)
+	at org.eclipse.dltk.internal.core.ModelManager$5.run(ModelManager.java:1228)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+Caused by: org.eclipse.osgi.framework.internal.core.AbstractBundle$BundleStatusException
+	... 15 more
+Root exception:
+org.eclipse.osgi.framework.internal.core.AbstractBundle$BundleStatusException
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.beginStateChange(AbstractBundle.java:1088)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.start(AbstractBundle.java:298)
+	at org.eclipse.osgi.framework.util.SecureAction.start(SecureAction.java:440)
+	at org.eclipse.osgi.internal.loader.BundleLoader.setLazyTrigger(BundleLoader.java:263)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseLazyStarter.postFindLocalClass(EclipseLazyStarter.java:107)
+	at org.eclipse.osgi.baseadaptor.loader.ClasspathManager.findLocalClass(ClasspathManager.java:469)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.findLocalClass(DefaultClassLoader.java:216)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findLocalClass(BundleLoader.java:395)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClassInternal(BundleLoader.java:464)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:421)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:412)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.loadClass(DefaultClassLoader.java:107)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:248)
+	at org.eclipse.dltk.internal.core.ModelManager$5.run(ModelManager.java:1228)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+
+!ENTRY org.eclipse.osgi 2 0 2025-06-16 16:31:28.441
+!MESSAGE While loading class "org.eclipse.dltk.internal.core.DeltaProcessor", thread "Thread[Worker-2,5,main]" timed out waiting (5014ms) for thread "Thread[main,6,main]" to finish starting bundle "org.eclipse.dltk.core_4.0.0.201206120848 [435]". To avoid deadlock, thread "Thread[Worker-2,5,main]" is proceeding but "org.eclipse.dltk.internal.core.DeltaProcessor" may not be fully initialized.
+!STACK 0
+org.osgi.framework.BundleException: State change in progress for bundle "reference:file:../../../pdt/eclipse/plugins/org.eclipse.dltk.core_4.0.0.201206120848.jar" by thread "main".
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.beginStateChange(AbstractBundle.java:1088)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.start(AbstractBundle.java:298)
+	at org.eclipse.osgi.framework.util.SecureAction.start(SecureAction.java:440)
+	at org.eclipse.osgi.internal.loader.BundleLoader.setLazyTrigger(BundleLoader.java:263)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseLazyStarter.postFindLocalClass(EclipseLazyStarter.java:107)
+	at org.eclipse.osgi.baseadaptor.loader.ClasspathManager.findLocalClass(ClasspathManager.java:469)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.findLocalClass(DefaultClassLoader.java:216)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findLocalClass(BundleLoader.java:395)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClassInternal(BundleLoader.java:464)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:421)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:412)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.loadClass(DefaultClassLoader.java:107)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:248)
+	at org.eclipse.dltk.internal.core.DeltaProcessingState.getDeltaProcessor(DeltaProcessingState.java:296)
+	at org.eclipse.dltk.internal.core.DeltaProcessingState.resourceChanged(DeltaProcessingState.java:555)
+	at org.eclipse.core.internal.events.NotificationManager$1.run(NotificationManager.java:291)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:42)
+	at org.eclipse.core.internal.events.NotificationManager.notify(NotificationManager.java:285)
+	at org.eclipse.core.internal.events.NotificationManager.broadcastChanges(NotificationManager.java:149)
+	at org.eclipse.core.internal.resources.Workspace.broadcastBuildEvent(Workspace.java:381)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:139)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:241)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+Caused by: org.eclipse.osgi.framework.internal.core.AbstractBundle$BundleStatusException
+	... 23 more
+Root exception:
+org.eclipse.osgi.framework.internal.core.AbstractBundle$BundleStatusException
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.beginStateChange(AbstractBundle.java:1088)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.start(AbstractBundle.java:298)
+	at org.eclipse.osgi.framework.util.SecureAction.start(SecureAction.java:440)
+	at org.eclipse.osgi.internal.loader.BundleLoader.setLazyTrigger(BundleLoader.java:263)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseLazyStarter.postFindLocalClass(EclipseLazyStarter.java:107)
+	at org.eclipse.osgi.baseadaptor.loader.ClasspathManager.findLocalClass(ClasspathManager.java:469)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.findLocalClass(DefaultClassLoader.java:216)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findLocalClass(BundleLoader.java:395)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClassInternal(BundleLoader.java:464)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:421)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:412)
+	at org.eclipse.osgi.internal.baseadaptor.DefaultClassLoader.loadClass(DefaultClassLoader.java:107)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:248)
+	at org.eclipse.dltk.internal.core.DeltaProcessingState.getDeltaProcessor(DeltaProcessingState.java:296)
+	at org.eclipse.dltk.internal.core.DeltaProcessingState.resourceChanged(DeltaProcessingState.java:555)
+	at org.eclipse.core.internal.events.NotificationManager$1.run(NotificationManager.java:291)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:42)
+	at org.eclipse.core.internal.events.NotificationManager.notify(NotificationManager.java:285)
+	at org.eclipse.core.internal.events.NotificationManager.broadcastChanges(NotificationManager.java:149)
+	at org.eclipse.core.internal.resources.Workspace.broadcastBuildEvent(Workspace.java:381)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:139)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:241)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+
+!ENTRY com.windriver.ide.target 1 0 2025-06-16 16:39:53.916
+!MESSAGE TM shutdown completed.
+!SESSION 2026-04-17 09:39:10.807 -----------------------------------------------
+eclipse.buildId=M20130131-0800/WB20180921-0527
+java.version=1.6.0_21
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=zh_CN
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY com.windriver.ide.common.ui 1 0 2026-04-17 09:39:24.039
+!MESSAGE The capability VxWorks Cert Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2026-04-17 09:39:24.039
+!MESSAGE The capability Wind River Hypervisor Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2026-04-17 09:39:24.039
+!MESSAGE The capability VxWorks 5.5.x Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2026-04-17 09:39:24.054
+!MESSAGE The capability Wind River Linux Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.core 1 0 2026-04-17 09:39:26.288
+!MESSAGE Workbench license obtained in 0.03s, no vendor information.
+
+!ENTRY com.windriver.ide 1 0 2026-04-17 09:39:26.491
+!MESSAGE Workbench start-up time: 3.76s, Main window shown after: 3.30s.
+
+!ENTRY com.windriver.ide.target 1 0 2026-04-17 09:39:27.350
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\dfw\\x86-win32\bin\dfwserver.exe  -protocol mi -io sockets -useregistry -session dfw-wb336-Administrator-0 -registryhost 127.0.0.1
+
+!ENTRY com.windriver.ide.target 1 0 2026-04-17 09:39:28.038
+!MESSAGE Connected to Wind River debug server backend at 127.0.0.1, 127.0.0.1:51830, PID=3504, Session="dfw-wb336-Administrator-0"
+
+!ENTRY com.windriver.ide.target 1 0 2026-04-17 09:39:28.053
+!MESSAGE Wind River Debug Server API Version '2.17.0' (build name 'DFW_BUILD_3_3_6_7 - 10/06/2016 09:57:12')
+
+!ENTRY com.windriver.ide.target 1 0 2026-04-17 09:40:34.681
+!MESSAGE TM shutdown completed.

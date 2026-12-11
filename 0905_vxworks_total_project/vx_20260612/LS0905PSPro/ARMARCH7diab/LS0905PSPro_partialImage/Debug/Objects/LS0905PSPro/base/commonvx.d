@@ -1,0 +1,3 @@
+LS0905PSPro_partialImage/Debug/Objects/LS0905PSPro/base/commonvx.o: \
+  F:/0905/old_banka/vx_20260609/LS0905PSPro/base/commonvx.c
+

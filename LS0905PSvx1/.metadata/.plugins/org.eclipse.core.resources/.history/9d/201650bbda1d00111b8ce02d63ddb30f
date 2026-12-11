@@ -1,0 +1,109 @@
+/*
+************************Copyright(c)2025 GKRC************************
+************************All rights reserved. ************************
+fileName:read_set_ipaddr.c、read_set_ipaddr.h
+Author:zrs、lqq
+version:V1.0.1
+function:read node id and set ipaddr. 
+*/
+/*
+****************************注意事项*********************************
+1、适用于vxworks和reworks开发环境,其余系统理论支持但未实际验证.
+2、确保文件路径为/tffs0/,此处不用宏定义为安全性考虑.
+3、确保node_id.coe在文件系统中,且格式遵守标准格式.
+4、在初始化阶段调用read_and_set_ipaddr()即可.
+5、若有其他更复杂的功能需求请联系author进行功能定制.
+
+*/
+/*
+************************软件版本修改日志*****************************
+1、添加全局节点id以便于在节点参数初始化时,直接配置节点id
+2、添加work_mode的参数切换
+
+*/
+#include "set_node_id_and_ip.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+unsigned int g_uw_my_node_id = 0;
+unsigned int g_uw_my_send_ip_flag = 0;
+extern unsigned int g_uw_work_mode;
+#ifdef test_function
+void ifconfig(char *pc_buf)
+{
+    return;
+}
+extern int  ifconfig (char *);
+#endif
+unsigned int g_puw_node_id[NODEIDLEN] = {0};
+void read_node_id()
+{
+	FILE *fp;
+	int i;
+	fp = fopen("/tffs0/node_id.coe","r");
+	if(NULL == fp)
+	{
+		perror("open node_id file error\r\n");
+		return;
+	}
+	for(i = 0;i < NODEIDLEN;i++)
+	{
+		if(1 != fscanf(fp,"%u",&g_puw_node_id[i]))
+		{
+			perror("read node_id file error\r\n");
+		}
+
+	}
+	fclose(fp);
+	return;
+}
+
+void ip_addr_modify(char* ipaddr,unsigned char ipaddrlen,char *macaddr,unsigned char macaddrlen,unsigned int id)
+{
+    if(id < 1 || id > 200)
+    {
+        printf("id error\r\n");
+        return;
+    }
+    unsigned int uw_ip_last = 0 + id;
+    unsigned char mac_high  = uw_ip_last / 100;
+    unsigned char mac_low   = uw_ip_last % 100;
+    snprintf(ipaddr,ipaddrlen,"gem0 192.168.0.%u",uw_ip_last);
+    if(mac_low < 10)
+    {
+        snprintf(macaddr,macaddrlen,"gem0 lladdr 01:02:03:04:0%d:0%d",mac_high,mac_low);
+    }
+    else
+    {
+        snprintf(macaddr,macaddrlen,"gem0 lladdr 01:02:03:04:0%d:%d",mac_high,mac_low);
+    }
+
+}
+void read_and_set_ipaddr()
+{
+	unsigned int uw_node_id = 0;
+    char pc_ipaddr[IPADDRLEN] = "gem0 192.168.0.000";
+    char pc_lladdr[MACADDRLEN] = "gem0 lladdr 01:02:03:04:00:00";
+    unsigned char pc_ipaddr_len = sizeof(pc_ipaddr);
+    unsigned char pc_lladdr_len = sizeof(pc_lladdr);
+#ifdef test_function
+    printf("%s\r\n",pc_ipaddr);
+    printf("%s\r\n",pc_lladdr);
+    for(uw_node_id = 1;uw_node_id <= 200;uw_node_id++)
+    {
+        ip_addr_modify(pc_ipaddr,pc_ipaddr_len,pc_lladdr,pc_lladdr_len,uw_node_id);
+        printf("%s\r\n",pc_ipaddr);
+        printf("%s\r\n",pc_lladdr);
+    }
+#endif
+    read_node_id();
+    uw_node_id = g_puw_node_id[0];
+    g_uw_my_node_id = uw_node_id;
+    g_uw_work_mode  = g_puw_node_id[1];
+    printf("node_id:%d\r\n",uw_node_id);
+    printf("node_work_mode:%d\r\n",g_uw_work_mode);
+    g_uw_my_send_ip_flag = (g_uw_my_node_id % 100) + 1;
+    ip_addr_modify(pc_ipaddr,pc_ipaddr_len,pc_lladdr,pc_lladdr_len,uw_node_id);
+    ifconfig(pc_ipaddr);
+    ifconfig(pc_lladdr);
+}

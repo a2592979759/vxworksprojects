@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="completion_proposal_size">
+	</section>
+	<section name="PDOMSearchPage">
+		<item value="227191" key="searchFlags"/>
+		<item value="false" key="caseSensitive"/>
+		<list key="previousPatterns">
+			<item value="receivetd"/>
+			<item value="speed_level_ct_param"/>
+			<item value="speed_level_ctrl_model"/>
+			<item value="mac_quitnet"/>
+			<item value="zzw_init"/>
+			<item value="init_task_work"/>
+			<item value="xvcServerInit"/>
+			<item value="symbolspeed"/>
+			<item value="g_u8PttSpeedLevel"/>
+			<item value="g_u8SpeedLevel"/>
+			<item value="g_uw_speed_level"/>
+			<item value="g_uw_symbol_speed"/>
+			<item value="xvcServerTask1"/>
+			<item value="ifconfig"/>
+			<item value="MAC_Main"/>
+			<item value="g_uw"/>
+			<item value="flag_ofmnquit"/>
+			<item value="mac_state_change"/>
+			<item value="slotCalib"/>
+			<item value="PS2PL_DATETIME_SET"/>
+			<item value="g_uw_work_mode"/>
+			<item value="timedelay_src"/>
+			<item value="ch_time_table1"/>
+			<item value="first_timedelay"/>
+			<item value="neighber_cnt"/>
+			<item value="S_of_node"/>
+			<item value="node_of_delay"/>
+			<item value="flag"/>
+			<item value="par_id_2_flag"/>
+			<item value="MAC_INTRASYNC_RxCCData_first_flag"/>
+			<item value="mac_chabnormal_quit"/>
+			<item value="par_id"/>
+			<item value="lifetime"/>
+			<item value="u16_mninnet_time"/>
+			<item value="u16_innet_time"/>
+			<item value="test_slotParaTask"/>
+			<item value="beidou_rtc"/>
+			<item value="CH_RTT_T3"/>
+			<item value="sender_supertime"/>
+			<item value="frame_flag"/>
+			<item value="g_psToa_calculate"/>
+			<item value="RTT_T0"/>
+			<item value="Intra_SyncFrame"/>
+			<item value="MAC_INTRASYNC_RxCCData"/>
+			<item value="node_time_para"/>
+			<item value="RTT_T1"/>
+			<item value="output"/>
+			<item value="ControlFrame_and_para"/>
+			<item value="udp_data_send_to_pc_task"/>
+			<item value="eRecv_udp_type"/>
+			<item value="eSend_to_ap_cmd_flag_allow"/>
+			<item value="eAp_cmd_null"/>
+			<item value="recv_iperf_data_form_ap"/>
+			<item value="eSend_to_ap_cmd_flag"/>
+			<item value="uw_send_to_ap_flag"/>
+			<item value="recv_iperf_data_form_ap_test"/>
+			<item value="send_iperf_data_to_ap_test"/>
+			<item value="eAp_get_cmd_flag"/>
+			<item value="ZZW_RFS_MAC_ADDRESS_DEFAULT_VALUE"/>
+			<item value="g_puw_node_id"/>
+			<item value="g_uw_my_node_id"/>
+			<item value="g_uw_pc_iperf_port_flag"/>
+			<item value="g_uw_recv_send_flag"/>
+			<item value="recv_from_pc_data_malloc_error_flag"/>
+			<item value="g_puc_send_to_pc_data"/>
+			<item value="g_puc_analysis_udp_data"/>
+			<item value="puc_udp_recv_data"/>
+			<item value="g_uw_pc_port"/>
+			<item value="UDP_PORT_NUM"/>
+			<item value="eGet_ap_cmd"/>
+			<item value="g_puc_udp_pc_ip"/>
+			<item value="g_puc_recv_from_pc_data_malloc"/>
+			<item value="udp_msg_data_recv"/>
+			<item value="UDP_MSG_Q_NUM"/>
+			<item value="mac_zsm_transition"/>
+			<item value="g_uw_frehop_num"/>
+			<item value="g_uw_slot_count_total"/>
+			<item value="g_execute_flag"/>
+			<item value="rec_to_ap"/>
+			<item value="ap_get_cmd"/>
+			<item value="AP_para_downlink"/>
+			<item value="recv_ap_str"/>
+			<item value="udp_data_analysis_task"/>
+			<item value="g_puw_analysis_udp_data"/>
+			<item value="ap_cmd_type"/>
+			<item value="send_to_ap"/>
+			<item value="udp_Task_Init"/>
+			<item value="WNU_DistributeMessage"/>
+			<item value="readPLBuf"/>
+			<item value="g_Dataintr_Flag"/>
+			<item value="g_Timeintr_Flag"/>
+			<item value="g_SendMsgFlag"/>
+			<item value="my_node_para"/>
+			<item value="task_init"/>
+			<item value="SP_Htons"/>
+			<item value="SP_Ntohs"/>
+			<item value="AOM_DebugInfo"/>
+			<item value="HL_GetHighBitValid"/>
+			<item value="setSendPara"/>
+			<item value="g_au8path"/>
+			<item value="PS2PL_SENDMSG_CHN_A"/>
+			<item value="nodeSW"/>
+		</list>
+	</section>
+	<section name="org.eclipse.cdt.ui.text.hover.CMacroExpansionExploration.internal">
+		<item value="384" key="size.width"/>
+		<item value="180" key="size.height"/>
+	</section>
+	<section name="CRenameRefactoringInputPage">
+		<item value="false" key="exhausiveFileSearch"/>
+		<item value="3" key="scope"/>
+		<item value="false" key="macroDefinition"/>
+		<item value="false" key="comment"/>
+		<item value="" key="workingset"/>
+		<item value="false" key="references_inv"/>
+	</section>
+	<section name="org.eclipse.cdt.ui.OPEN_ACTION_SELECTION_DIALOG_SECTION">
+		<item value="503" key="DIALOG_WIDTH"/>
+		<item value="222" key="DIALOG_Y_ORIGIN"/>
+		<item value="738" key="DIALOG_X_ORIGIN"/>
+		<item value="490" key="DIALOG_HEIGHT"/>
+		<item value="1|Microsoft YaHei UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Microsoft YaHei UI" key="DIALOG_FONT_NAME"/>
+	</section>
+	<section name="org.eclipse.cdt.ui.text.hover.CMacroExpansionExploration">
+	</section>
+</section>

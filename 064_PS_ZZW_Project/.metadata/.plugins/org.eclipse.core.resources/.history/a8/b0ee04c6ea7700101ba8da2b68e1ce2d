@@ -1,0 +1,14 @@
+#include "bram.h"
+
+
+void vBramWrite(unsigned int offset, unsigned int value)
+{
+	*((volatile unsigned int *)(BRAM_WRITE_BASE + offset * 4)) = value;
+}
+
+unsigned int uwBramRead(unsigned int offset)
+{
+	unsigned int value;
+	value = *((volatile unsigned int *)(BRAM_READ_BASE + offset * 4));
+	return value;
+}

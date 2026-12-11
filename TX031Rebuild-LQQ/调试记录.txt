@@ -1,0 +1,331 @@
+在bootloader阶段输入?查看当前可用的启动方式
+？
+File System Boot Device Formats:
+ boot device: fs
+ file name: /FileSystemDeviceName/vxWorks
+ other: network device name
+此时为什么通过qspi启动(或者sdcard启动)，BOOT.bin放置在对应的存储空间内，此时输入c修改DEFAULT_BOOT_LINE重启之后仍然为default的值？
+
+Boot Flags:
+  0x0002 -   load local system symbols
+  0x0004 -   don't autoboot
+  0x0008 -   quick autoboot (no countdown)
+  0x0080 -   use tftp to get boot image
+  0x0400 -   System in debug mode
+
+Available Boot Devices:
+  File System Devices: /sd0:1 
+  Enhanced Network Devices:  gem0
+  
+输入devs后可以查看到对应的驱动(VIP工程中的组件)是否添加完成 
+
+对于BSP与VIP必须修改的点：1、2
+将/* SDHC */处修改为
+1、
+/*devcfg*/
+#define DRV_RESOURCE_ZYNQ7K_DEVC
+
+/*File System*/
+#define INCLUDE_DOSFS
+#define INCLUDE_DOSFS_MAIN
+#define INCLUDE_DOSFS_CHKDSK
+#define INCLUDE_DOSFS_FMT
+#define INCLUDE_DOSFS_FAT
+#define INCLUDE_DOSFS_SHOW
+#define INCLUDE_DOSFS_DIR_VFAT
+#define INCLUDE_DOSFS_DIR_FIXED
+#define INCLUDE_FS_MONITOR
+#define INCLUDE_FS_EVENT_UTIL
+#define INCLUDE_ERF
+#define INCLUDE_XBD
+#define INCLUDE_XBD_TRANS
+#define INCLUDE_DEVICE_MANAGER
+#define INCLUDE_XBD_BLK_DEV
+#define INCLUDE_XBD_PART_LIB
+#define INCLUDE_DISK_UTIL
+/*ftp*/
+#define INCULDE_IPFTPC
+#define INCULDE_IPFTPS
+
+/*SD/eMMC*/
+//#define DRV_ZYNQ_SDHC_CTRL
+//#define DRV_SDSTORAGE_CARD
+//#define DRV_MMCSTORAGE_CARD
+或者
+#define INCLUDE_BOOT_FILESYSTEMS
+#undef DRV_STORAGE_SDHC
+#define DRV_STORAGE_SDHC
+
+2、串口等时钟，串口号是否对上？phy地址是否ok以及使用到两个串口或者两个网口该如何？以及挂载中断。(两者同时进行修改还是只需要修改VIP工程？亦或者说BIP工程通过设置可以直接生成bootrom)
+第一次需要将文件系统格式化然后拷贝数据到对应的块设备中：   
+dosFsVolFormat ("/sd0:1", 0x20, 0);    /@ FAT32 format @/
+dosFsVolFormat ("/sd0:1", 0x10, 0);    /@ FAT16 format @/
+copy ("vxWorks", "/sd0:1/vxWorks")
+copy ("BOOT.bin", "/sd0:1/BOOT.bin")
+添加各类cmd组件or网络服务(例如ftp)
+对于ftp而言需要将FTPS_INITIAL_DIR设置为"/sd0:1"
+后续的启动脚本也需要做类似修改
+
+网络驱动因为电脑的自动协商？导致加载很慢，改为100M全双工之后就OK了
+串口存在乱码的情况，将VIP工程中的ZYNQ7K_UART_CLK改成与BSP工程中的一致为100000000即可
+
+2025-5-28日~2025-5-30日
+1、加载z7的bit
+2、保存DEFAULT_BOOT_LINE重启之后仍然为default的值(或者直接修改DEFAULT_BOOT_LINE参数)
+#define DEFAULT_BOOT_LINE \
+    "fs(0,0)host:/sd0:1/vxWorks h=192.168.0.51 e=192.168.0.50:ffffff00 \
+     g=192.168.0.1 u=target pw=vxTarget f=0x08 tn=xlnx_zynq7k s=/sd0:1/startAPP.sh o=gem0"
+	 默认这个DEFAULT_BOOT_LINE，在第一次使用的时候，直接修改为网络加载即可
+此参数时用于修改BOOT的路径，
+#define BOOTROM_DIR  "/mmc0:1"
+
+3、中断和gpio调试(中断绑定和挂载，以及GPIO的输出)，需要对PL进行调试
+4、添加其他的功能，并进行验证，确保环境的稳定性
+5、IIC驱动的验证
+6、驱动添加和linux的区别？
+
+bootrom的参数是只读的,所以启动参数需要在BSP中进行提前的修改
+bootrom中各个参数的含义，对于flags而言，0x00代表着8秒倒计时之后自动引导程序,0x08快速自动引导。o不从网络引导又需要激活网络的时候，该参数用来指定默认的网络接口
+而后boot device参数一样仍然使用驱动程序的名字来标识设备gem0(系统启动之后可以使用devs进行查看)
+其他参数可以在使用的时候进行查找，DEFAULT_BOOT_LINE只需要在BSP中修改即可
+
+wftpd只需要打开log并且需要设置好与启动参数对应的内容即可
+启动应用程序脚本startApp.sh或者可以直接在VIP工程usrAppInit.c中参考不拍照即可
+VIP工程中包含INCLUDE_RTP_APPL_INIT_BOOTLINE
+再创建startAPP.sh即可,需要留意startAPP.sh是c解释的脚本可以直接执行shell的代码
+ld 1,0,"/sd0:1/zynqAPP.out"
+sp main
+#直接配置网络ip和子网掩码以及mac地址等
+ModuleShow可以直接查看当前加载的模块
+
+FTP传输记得二进制流传输，否则会出现不知名bug？
+sdcard等是否会出现设备目前被占用(正在使用的情况？)导致目前设备无法读或者写
+
+ld(): error loading file (errno = 0x61001c).
+通常与目标文件的重定位问题有关，可以使用长跳转
+对于gnu可以使用-mlongcall选项
+对于Diab编译器可以使用-Xcode-absolute-far解决
+
+可以通过isrShow查看绑定的中断
+使用ls等命令？替换为dir？
+vxworks启动之后打印图标和logo？
+vxworks驱动加载时间如何有效的缩短？(思考或许可以节省几秒钟)
+
+
+动态加载bit
+方法一：修改xilinx官方提供的裸机示例代码
+官方示例F:\vivadoRelationSoft\SDK\2018.3\data\embeddedsw\XilinxProcessorIPLib\drivers中的
+XDcfgPolledExample在进行XDcfg_Transfer之前进行复位
+void PLReset(XDcfg *_DcfgInstancePtr)
+{
+	u32 CtrlReg;
+	CtrlReg = XDcfg_ReadReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_CTRL_OFFSET);
+	XDcfg_WriteReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_CTRL_OFFSET,CtrlReg | XDCFG_CTRL_PCFG_PROG_B_MASK);
+	
+	CtrlReg = XDcfg_ReadReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_CTRL_OFFSET);
+	XDcfg_WriteReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_CTRL_OFFSET,CtrlReg & (~XDCFG_CTRL_PCFG_PROG_B_MASK));
+	
+
+	while((XDcfg_ReadReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_STATUS_OFFSET) & XDCFG_STATUS_PCFG_INIT_MASK) == 1);
+
+	CtrlReg = XDcfg_ReadReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_CTRL_OFFSET);
+	XDcfg_WriteReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_CTRL_OFFSET,CtrlReg | XDCFG_CTRL_PCFG_PROG_B_MASK);
+
+	while((XDcfg_ReadReg(_DcfgInstancePtr->Config.BaseAddr,XDCFG_STATUS_OFFSET) & XDCFG_STATUS_PCFG_INIT_MASK) == 0);
+	
+}
+
+方法二：直接使用vxworks的驱动
+将bit文件转换为bin文件
+void vGetBinFile() 
+{
+	FILE *fp;
+	char *fileBuf;
+	u32  *uxPbuf;
+	int i;
+	unsigned int count = 0;
+	unsigned int fileLen = 0;
+
+	if ((fp = fopen("/sd0:1/zynqZ7BitStream.bit", "rb")) == NULL) {
+		printf("Z7BitStream Open File Failed\n\r");
+		return;
+	}
+	fseek(fp,0,SEEK_END);
+	fileLen = ftell(fp);
+
+	if(fileLen)
+		printf("Z7 File Size:%d\n\r",fileLen);
+	rewind(fp);
+	
+	fileBuf = (char *) malloc(fileLen);
+	fread(fileBuf, sizeof(char), fileLen, fp);			
+	fclose(fp);
+	if ((fp = fopen("/sd0:1/zynqZ7BitStream.bin", "wb")) == NULL)
+	{
+		printf("Z7BitStream Open File Failed\n\r");
+		return;
+	}
+	/*find 0xff*/
+	while(1)
+	{
+		if((*fileBuf) == 0xFF)
+			break;
+		count++;
+		fileBuf++;
+	}
+	uxPbuf = fileBuf;
+	for(i = 0;i < ((fileLen - count)/4);i++)
+	{
+		*uxPbuf = SWAP32(*uxPbuf);
+		uxPbuf++;
+	}
+	
+	fwrite(fileBuf,sizeof(char), (fileLen-count), fp);
+	printf("Z7 File Size:%d\n\r",fileLen-count);
+	fclose(fp);
+	fileBuf -= (count);
+	free(fileBuf);
+	
+}
+然后使用
+cp "/sd0:1/zynqZ7BitStream.bin","/devCfg"即可
+此时可以发现bit文件和bin文件的区别
+bin文件是直接从连续多个0xff中的第一个0xff开始的(能被四整除)
+bit文件前面包含一段头，可以直接进行日期的读取
+调试加载PL的心得：耐心一点多做尝试，查看手册以及资料，进行验证
+很多驱动都是基于例程做修改，不需要从零开始进行驱动代码的全编写，基本上流程不会存在大问题，可能只是某个寄存器需要修改，主要是能够看得懂源码并进行移植和修改。
+可以上电的时候采用方法一，后续采用方法二，实测方法一不一定每次均成功，功能方面待优化。
+
+
+如果emmc不能使用并且sd卡硬件条件不具备的情况下，可以使用qspi flash作为boot.bin存放的同时,作为文件系统的挂载处(后续vxworks和其余文件均放此处)。
+在vip工程component configuration 中搜索tffs包含include_tffs即可囊括其余sub组件，在bsp工程中#define INCLUDE_TFFS
+参考target.ref文件
+\sh TrueFFS
+The standard Wind River TrueFFS product is supported in this release.
+
+This BSP uses Quad-SPI flash as the TrueFFS media.
+
+Note: Bootloader and TFFS are sharing the same flash part, so please be very
+careful because misusing of TFFS may damage the bootloader and cause the
+board failure to boot up.
+
+To use it, define INCLUDE_TFFS in config.h or your VIP and file system configuration
+is usually needed. Please refer to"Block Device File System Configuration" chapter
+below for more details about how to use TrueFFS device on VxWorks file system.
+
+When using TrueFFS on a new FLASH for the first time, you should format and
+configure the FLASH by using:
+
+\cs
+    sysTffsFormat ();
+    usrTffsConfig (0, 0, "/tffs0");
+\ce
+
+If you are using dosFs, please use
+
+\cs
+    dosfsDiskFormat ("/tffs0");     /@ For VxWorks 6.6 and later version @/
+\ce
+
+Note: If you are running these commands in the VxWorks target shell, please use
+
+\cs
+    sp sysTffsFormat
+\ce
+
+to format the FLASH as it would take long time to complete.
+怎么调qspi flash？需要大改？或者说怎么做适配？qspi flash可以调通为什么不调emmc？
+
+
+在绑定中断的时候在xlnx_zynq7k.h
+#define INT_LVL_PL_0				(61)
+#define INT_LVL_PL_1				(62)
+#define INT_LVL_PL_2				(63)
+#define INT_LVL_PL_3				(64)
+#define INT_LVL_PL_4				(65)
+#define INT_LVL_PL_5				(66)
+#define INT_LVL_PL_6				(67)
+#define INT_LVL_PL_7				(68)
+#define INT_LVL_PL_8				(84)
+#define INT_LVL_PL_9				(85)
+#define INT_LVL_PL_10				(86)
+#define INT_LVL_PL_11				(87)
+#define INT_LVL_PL_12				(88)
+#define INT_LVL_PL_13				(89)
+#define INT_LVL_PL_14				(90)
+#define INT_LVL_PL_15				(91)
+
+#define INT_VEC_PL_0                IVEC_TO_INUM(INT_LVL_PL_0)
+#define INT_VEC_PL_1                IVEC_TO_INUM(INT_LVL_PL_1)
+#define INT_VEC_PL_2                IVEC_TO_INUM(INT_LVL_PL_2)
+#define INT_VEC_PL_3                IVEC_TO_INUM(INT_LVL_PL_3)
+#define INT_VEC_PL_4                IVEC_TO_INUM(INT_LVL_PL_4)
+#define INT_VEC_PL_5                IVEC_TO_INUM(INT_LVL_PL_5)
+#define INT_VEC_PL_6                IVEC_TO_INUM(INT_LVL_PL_6)
+#define INT_VEC_PL_7                IVEC_TO_INUM(INT_LVL_PL_7)
+#define INT_VEC_PL_8                IVEC_TO_INUM(INT_LVL_PL_8)
+#define INT_VEC_PL_9                IVEC_TO_INUM(INT_LVL_PL_9)
+#define INT_VEC_PL_10               IVEC_TO_INUM(INT_LVL_PL_10)
+#define INT_VEC_PL_11               IVEC_TO_INUM(INT_LVL_PL_11)
+#define INT_VEC_PL_12               IVEC_TO_INUM(INT_LVL_PL_12)
+#define INT_VEC_PL_13               IVEC_TO_INUM(INT_LVL_PL_13)
+#define INT_VEC_PL_14               IVEC_TO_INUM(INT_LVL_PL_14)
+#define INT_VEC_PL_15               IVEC_TO_INUM(INT_LVL_PL_15)
+
+在hwconf.c中
+    { INT_VEC_PL_0,        "pl_interrupt",     	   0,       0 },
+    { INT_VEC_PL_1,        "pl_interrupt",     	   0,       1 },
+    { INT_VEC_PL_2,        "pl_interrupt",     	   0,       2 },
+    { INT_VEC_PL_3,        "pl_interrupt",     	   0,       3 },
+	{ INT_VEC_PL_4,        "pl_interrupt",     	   0,       4 },
+    { INT_VEC_PL_5,        "pl_interrupt",     	   0,       5 },
+    { INT_VEC_PL_6,        "pl_interrupt",     	   0,       6 },
+    { INT_VEC_PL_7,        "pl_interrupt",     	   0,       7 },
+	{ INT_VEC_PL_8,        "pl_interrupt",     	   0,       8 },
+    { INT_VEC_PL_9,        "pl_interrupt",     	   0,       9 },
+    { INT_VEC_PL_10,       "pl_interrupt",     	   0,       10 },
+    { INT_VEC_PL_11,       "pl_interrupt",     	   0,       11 },
+	{ INT_VEC_PL_12,       "pl_interrupt",     	   0,       12 },
+    { INT_VEC_PL_13,       "pl_interrupt",     	   0,       13 },
+    { INT_VEC_PL_14,       "pl_interrupt",     	   0,       14 },
+    { INT_VEC_PL_15,       "pl_interrupt",     	   0,       15 },
+其余照旧即可
+但是在哪怕vip工程中没有进行如上绑定
+在执行
+#include "intterruptGic.h"
+#include "common.h"
+#include "intLib.h"
+
+void isrFromPLHandler()
+{
+	
+}
+
+void PLIsrInitOfNumber0()
+{
+	int ret;
+//	vx_FGicPs_Set_PrioTrigType(62, 128, 3);
+	ret = intConnect((VOIDFUNCPTR *)INT_LVL_PL_0, isrFromPLHandler, 0);
+	if(ret == ERROR)
+	{
+		logMsg("INT_LVL_PL_0 handler cannot be built\n", 1, 2, 3, 4, 5, 6);
+		return;
+	}
+	ret = intEnable(INT_LVL_PL_0);
+	if(ret == ERROR)
+	{
+		logMsg("INT_LVL_PL_0 intEnable error\n", 1, 2, 3, 4, 5, 6);
+		return;
+	}
+	return ;
+}
+之后均可以通过isrShow看到0x56e8f50  isr7                        61         isrFromPLHandler  已经绑定。
+此中类型中断与直接操作寄存器？实际看来操作的均是同样的寄存器，只是操作系统进行了封装。
+
+
+
+
+
+
+
+   

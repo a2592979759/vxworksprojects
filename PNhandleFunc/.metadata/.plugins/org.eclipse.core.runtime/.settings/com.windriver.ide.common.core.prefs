@@ -1,0 +1,16 @@
+//PROJECT/pnfunc/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:default=false
+//PROJECT/pnfunc/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:staticanalysisMode=0
+//PROJECT/pnfunc/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:useProject=false
+//PROJECT/testVip/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:default=false
+//PROJECT/testVip/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:projectSetting=-I$(WIND_BASE)/target/h -I$(WIND_BASE)/target/config/comps/src -I$(WIND_BASE)/target/h/wrn/coreip -I$(WIND_BASE)/target/src/drv -I$(WIND_BASE)/target/src -I$(WIND_BASE)/target/config -DPRJ_BUILD -D_WRS_KERNEL
+//PROJECT/testVip/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:simulatedcompiler=ccarm
+//PROJECT/testVip/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:simulatedcompilerChanged=true
+//PROJECT/testVip/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:staticanalysisMode=0
+//PROJECT/testVip/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:useProject=true
+//PROJECT/vip1/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:default=false
+//PROJECT/vip1/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:projectSetting=-I$(WIND_BASE)/target/h -I$(WIND_BASE)/target/config/comps/src -I$(WIND_BASE)/target/h/wrn/coreip -I$(WIND_BASE)/target/src/drv -I$(WIND_BASE)/target/src -I$(WIND_BASE)/target/config -DPRJ_BUILD -D_WRS_KERNEL
+//PROJECT/vip1/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:simulatedcompiler=ccarm
+//PROJECT/vip1/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:simulatedcompilerChanged=true
+//PROJECT/vip1/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:staticanalysisMode=0
+//PROJECT/vip1/class\ com.windriver.ide.core.build.model.WRUserDefinedPathEntryContainer\:useProject=true
+eclipse.preferences.version=1

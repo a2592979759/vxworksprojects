@@ -1,0 +1,5 @@
+set WIND_BASE G:/WindRiver3.3/WindRiver3.3/vxworks-6.9
+set VSB_DIR G:/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib_smp
+set BSP_DIR ../../xlnx_zynq7k
+set ANALYSIS_DKM_DIR G:/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib_smp/arm/ARMARCH7/common/dkm/analysis
+set PRJ_FULL_PATH D:/ls20230009vxworks/vx_bootrom/vip3

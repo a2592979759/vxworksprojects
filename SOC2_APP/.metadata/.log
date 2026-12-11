@@ -1,0 +1,78 @@
+!SESSION 2025-08-01 10:53:13.133 -----------------------------------------------
+eclipse.buildId=M20130131-0800/WB20180921-0527
+java.version=1.6.0_21
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=zh_CN
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-01 10:53:21.990
+!MESSAGE The capability VxWorks Cert Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-01 10:53:21.990
+!MESSAGE The capability Wind River Hypervisor Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-01 10:53:22.006
+!MESSAGE The capability VxWorks 5.5.x Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-01 10:53:22.006
+!MESSAGE The capability Wind River Linux Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.core 1 0 2025-08-01 10:53:28.692
+!MESSAGE Workbench license obtained in 0.47s, no vendor information.
+
+!ENTRY com.windriver.ide 1 0 2025-08-01 10:53:31.035
+!MESSAGE Workbench start-up time: 14.15s, Main window shown after: 10.95s.
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-01 10:53:43.470
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\foundation\x86-win32\bin\wtxregd.exe
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-01 10:54:04.621
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\dfw\\x86-win32\bin\dfwserver.exe  -protocol mi -io sockets -useregistry -session dfw-wb336-Administrator -registryhost 127.0.0.1
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-01 10:54:06.261
+!MESSAGE Connected to Wind River debug server backend at 127.0.0.1, 127.0.0.1:50475, PID=9272, Session="dfw-wb336-Administrator"
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-01 10:54:06.418
+!MESSAGE Wind River Debug Server API Version '2.17.0' (build name 'DFW_BUILD_3_3_6_7 - 10/06/2016 09:57:12')
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-01 10:58:28.543
+!MESSAGE TM shutdown completed.
+!SESSION 2025-08-11 08:38:29.390 -----------------------------------------------
+eclipse.buildId=M20130131-0800/WB20180921-0527
+java.version=1.6.0_21
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=zh_CN
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-11 08:38:36.919
+!MESSAGE The capability VxWorks Cert Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-11 08:38:36.935
+!MESSAGE The capability Wind River Hypervisor Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-11 08:38:36.950
+!MESSAGE The capability VxWorks 5.5.x Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.ui 1 0 2025-08-11 08:38:36.950
+!MESSAGE The capability Wind River Linux Development was disabled due to errors in the underlying platform. Once the platform is registered properly to install.properties Workbench support will be reenabled automatically. 
+
+!ENTRY com.windriver.ide.common.core 1 0 2025-08-11 08:38:41.434
+!MESSAGE Workbench license obtained in 0.30s, no vendor information.
+
+!ENTRY com.windriver.ide 1 0 2025-08-11 08:38:42.793
+!MESSAGE Workbench start-up time: 11.36s, Main window shown after: 9.40s.
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-11 08:38:55.243
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\foundation\x86-win32\bin\wtxregd.exe
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-11 08:38:59.976
+!MESSAGE E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\dfw\\x86-win32\bin\dfwserver.exe  -protocol mi -io sockets -useregistry -session dfw-wb336-Administrator -registryhost 127.0.0.1
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-11 08:39:00.429
+!MESSAGE TM shutdown completed.
+
+!ENTRY org.eclipse.core.jobs 2 2 2025-08-11 08:39:01.757
+!MESSAGE Job found still running after platform shutdown.  Jobs should be canceled by the plugin that scheduled them during shutdown: com.windriver.tm.core.backend.internal.BackendLaunchJob
+
+!ENTRY com.windriver.ide.target 1 0 2025-08-11 08:39:02.038
+!MESSAGE Connected to Wind River debug server backend at 127.0.0.1, 127.0.0.1:49852, PID=8444, Session="dfw-wb336-Administrator"

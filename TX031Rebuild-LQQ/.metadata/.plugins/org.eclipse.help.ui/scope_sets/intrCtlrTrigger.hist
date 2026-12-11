@@ -1,0 +1,5 @@
+#Mon Jun 16 09:39:49 CST 2025
+__DEFAULT__=false
+org.eclipse.help.ui.localSearch.master=true
+org.eclipse.help.ui.localSearch.workingSet=Default
+expression=intrCtlrTrigger

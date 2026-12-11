@@ -1,0 +1,5 @@
+set WIND_BASE E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9
+set VSB_DIR E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib_smp
+set BSP_DIR E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/config/xlnx_zynq7k
+set ANALYSIS_DKM_DIR E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/vxworks-6.9/target/lib_smp/arm/ARMARCH7/common/dkm/analysis
+set PRJ_FULL_PATH E:/vxworksProject/PNhandleFunc/testVip

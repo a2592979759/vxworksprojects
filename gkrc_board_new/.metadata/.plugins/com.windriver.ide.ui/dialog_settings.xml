@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SAIspCalculatorDialog">
+	</section>
+	<section name="SAProperties">
+	</section>
+	<section name="WRProjectWizard">
+		<list key="WRWizardNewProjectCreationPage.STORE_PROJECT_LOCATION">
+			<item value="H:\ProjectZhouyu\LS20250905Project\gkrc_board_new\LS0905PSPro"/>
+		</list>
+	</section>
+</section>

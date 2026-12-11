@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move &apos;task_init.c&apos; to &apos;mac&apos;" description="Move &apos;task_init.c&apos; to &apos;mac&apos;" destination="mac" element1="base/task_init.c" element2="base/task_init.h" flags="7" id="org.eclipse.ltk.core.refactoring.move.resources" resources="2" stamp="1769602611616" updateReferences="true"/>
+</session>

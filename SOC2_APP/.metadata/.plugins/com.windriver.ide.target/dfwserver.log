@@ -1,0 +1,19 @@
+# 08:39:00.898:0: Opening log file on: Mon Aug 11 08:39:00 2025
+# 08:39:00.898:0: DFW_BUILD_3_3_6_7 - 10/06/2016 09:57:12
+# 08:39:00.898:0: DFW plugin directories: E:/lqqSoftwareE/WindRiver3.3/WindRiver3.3/workbench-3.3/dfw/host/x86-win32/dfwplugins
+# 08:39:00.898:0: E:\lqqSoftwareE\WindRiver3.3\WindRiver3.3\workbench-3.3\dfw\x86-win32\bin\dfwserver.exe -protocol mi -io sockets -useregistry -session dfw-wb336-Administrator -registryhost 127.0.0.1 -ls+ E:/vxworksProject/SOC2_APP/.metadata/.plugins/com.windriver.ide.target/dfwserver.log -lt+ E:/vxworksProject/SOC2_APP/.metadata/.plugins/com.windriver.ide.target/dfwstatus.log 
+# 08:39:01.866:1: Opening session 2c71968
+08:39:01.866:1: c:	\0012
+08:39:01.866:1: c:	-wrs-log -lt "" -max 5M
+08:39:01.866:1: r:	^done
+08:39:01.866:1: r:	(gdb)
+08:39:01.866:1: r:	^done,lt="E:/vxworksProject/SOC2_APP/.metadata/.plugins/com.windriver.ide.target/dfwstatus.log",lt="E:/vxworksProject/SOC2_APP/.metadata/.plugins/com.windriver.ide.target/dfwstatus.log"
+08:39:01.866:1: r:	(gdb)
+08:39:01.866:1: c:	-wrs-log -ls "" -max 5M
+08:39:01.913:1: r:	^done,ls="E:/vxworksProject/SOC2_APP/.metadata/.plugins/com.windriver.ide.target/dfwserver.log",ls="E:/vxworksProject/SOC2_APP/.metadata/.plugins/com.windriver.ide.target/dfwserver.log"
+08:39:01.913:1: r:	(gdb)
+# 08:39:01.913:1: Closing session 2c71968
+# 08:39:01.929:0: (listening - gdbmi on port 49852)
+# 08:39:01.976:0: initialization finished, pid=8444
+# 08:39:02.038:2: Opening session 3fbc270
+# 08:39:02.632:2: Closing session 3fbc270

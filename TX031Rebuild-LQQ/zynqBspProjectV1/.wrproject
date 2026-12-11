@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wrxml>
+    <properties platform="VxWorks" platform_name="vxworks-6.9" root="1" type="BoardSupportPackageProject"/>
+    <attributes>
+        <mapAttribute>
+            <intAttribute key="BuildSupportEnabled" value="1"/>
+            <booleanAttribute key="BuildTargetCentric" value="false"/>
+            <listAttribute key="BLD::Tgt|Targets">
+                <stringAttribute value="xlnx_zynq7k"/>
+            </listAttribute>
+            <stringAttribute key="BLD::Tgt|Target|xlnx_zynq7k|ToolName" value="BSP Build Rule"/>
+            <stringAttribute key="BLD::Info|cmd" value="make --no-print-directory"/>
+            <listAttribute key="BLD::Info|specs">
+                <stringAttribute value="bootloader"/>
+                <stringAttribute value="bootloader.bin"/>
+                <stringAttribute value="bootloader.hex"/>
+                <stringAttribute value="bootloader_uncmp"/>
+                <stringAttribute value="bootloader_uncmp.bin"/>
+                <stringAttribute value="bootloader_uncmp.hex"/>
+                <stringAttribute value="bootloader_res"/>
+                <stringAttribute value="bootloader_res.bin"/>
+                <stringAttribute value="bootloader_res.hex"/>
+                <stringAttribute value="bootloader_res_high"/>
+                <stringAttribute value="bootloader_res_high.bin"/>
+                <stringAttribute value="bootloader_res_high.hex"/>
+            </listAttribute>
+            <stringAttribute key="BLD::Info|redirDir|bootloader" value="bootloader"/>
+            <stringAttribute key="BLD::Info|redirRoot" value=""/>
+            <stringAttribute key="BLD::Info|defaultSpec" value="bootloader"/>
+            <listAttribute key="BLD::Info|Tools">
+                <stringAttribute value="BSP Build Rule"/>
+            </listAttribute>
+            <booleanAttribute key="BLD::Info|Tool|BSP Build Rule|object" value="true"/>
+            <listAttribute key="BLD::Info|GlobalMacros">
+                <stringAttribute value="BSP_DIR"/>
+                <stringAttribute value="TOOL_CHAIN"/>
+            </listAttribute>
+            <stringAttribute key="BLD::Info|GlobalMacro|BSP_DIR" value="$(WIND_HOME)/vxworks-6.9/target/config/xlnx_zynq7k"/>
+            <stringAttribute key="BLD::Info|GlobalMacro|TOOL_CHAIN" value="diab"/>
+        </mapAttribute>
+    </attributes>
+</wrxml>
